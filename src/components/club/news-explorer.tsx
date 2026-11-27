@@ -63,7 +63,7 @@ export function NewsExplorer({
       : items.filter((item) => item.squad === value).length;
 
   return (
-    <section className={cn("bg-background py-section", className)}>
+    <section className={cn("py-section", className)}>
       <Container size="wide" className="flex flex-col gap-8">
         {squads.length > 1 ? (
           <div

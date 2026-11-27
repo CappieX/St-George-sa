@@ -15,6 +15,7 @@ export async function generateMetadata({
   const locale = toLocale(segment);
   const dict = getDictionary(locale);
   return buildMetadata({
+    locale,
     title: dict.nav.membership,
     description: dict.membership.description,
     path: routePaths.membership,
@@ -41,10 +42,10 @@ export default async function MembershipPage({
         description={dict.membership.description}
       />
 
-      <section className="bg-background py-section">
+      <section className="py-section">
         <Container size="wide">
           <Card className="items-center gap-4 border-dashed p-12 text-center">
-            <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-50 text-heritage-500">
+            <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-500/15 text-heritage-300">
               <Ticket aria-hidden className="h-6 w-6" />
             </span>
             <Badge tone="outline">{dict.verification.missing}</Badge>

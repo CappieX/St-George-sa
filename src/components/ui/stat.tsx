@@ -16,7 +16,7 @@ export function Stat({ value, label, hint, tone = "light", className }: StatProp
       <span
         className={cn(
           "font-display text-display-sm font-bold tabular-nums tracking-[-0.02em]",
-          tone === "light" ? "text-heritage-600" : "text-club-400",
+          tone === "light" ? "text-ivory-50" : "text-club-400",
         )}
       >
         {value}

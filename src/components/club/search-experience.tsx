@@ -103,7 +103,7 @@ export function SearchExperience({
               type="button"
               onClick={() => setQuery("")}
               aria-label={dict.search.clear}
-              className="absolute inset-y-0 end-2 my-auto inline-flex h-10 w-10 items-center justify-center rounded-pill text-muted transition-colors duration-300 ease-sg-out hover:text-heritage-600"
+              className="absolute inset-y-0 end-2 my-auto inline-flex h-10 w-10 items-center justify-center rounded-pill text-muted transition-colors duration-300 ease-sg-out hover:text-club-400"
             >
               <X aria-hidden className="h-5 w-5" />
             </button>
@@ -157,13 +157,13 @@ export function SearchExperience({
                   <li key={entry.id}>
                     <Link
                       href={entry.href}
-                      className="group flex items-start gap-4 rounded-lg border border-border bg-surface px-4 py-3 transition-colors duration-300 ease-sg-out hover:border-heritage-300"
+                      className="group flex items-start gap-4 rounded-lg border border-border bg-surface px-4 py-3 transition-colors duration-300 ease-sg-out hover:border-heritage-500/60"
                     >
                       <Badge tone="outline" className="mt-0.5 shrink-0">
                         {dict.search.kinds[entry.kind]}
                       </Badge>
                       <span className="flex min-w-0 flex-col gap-0.5">
-                        <span className="truncate font-display text-body font-semibold text-foreground group-hover:text-heritage-700">
+                        <span className="truncate font-display text-body font-semibold text-foreground group-hover:text-club-400">
                           {entry.title}
                         </span>
                         {entry.subtitle ? (

@@ -58,7 +58,7 @@ export function PlayerNavigation({
       <Link
         href={localePath(locale, `${routePaths.players}/${player.slug}`)}
         className={cn(
-          "group flex flex-1 items-center gap-2 rounded-lg border border-border bg-surface px-4 py-3 text-body-sm text-foreground transition-colors duration-300 ease-sg-out hover:border-heritage-400 hover:text-heritage-600",
+          "group flex flex-1 items-center gap-2 rounded-lg border border-border bg-surface px-4 py-3 text-body-sm text-foreground transition-colors duration-300 ease-sg-out hover:border-heritage-400 hover:text-club-400",
           direction === "next" && "flex-row-reverse text-right",
         )}
       >
@@ -83,7 +83,7 @@ export function PlayerNavigation({
       {teamHref ? (
         <Link
           href={teamHref}
-          className="flex items-center justify-center gap-2 rounded-lg border border-border bg-surface-muted px-4 py-3 text-body-sm font-semibold text-foreground transition-colors duration-300 ease-sg-out hover:border-heritage-400 hover:text-heritage-600"
+          className="flex items-center justify-center gap-2 rounded-lg border border-border bg-surface-muted px-4 py-3 text-body-sm font-semibold text-foreground transition-colors duration-300 ease-sg-out hover:border-heritage-400 hover:text-club-400"
         >
           <Users aria-hidden className="h-4 w-4" />
           <span className="truncate">{teamName ?? dict.player.backToTeam}</span>

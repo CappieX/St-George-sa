@@ -84,7 +84,7 @@ export function SquadShowcase({
               return (
                 <Card key={team.id} interactive className="group relative">
                   <CardBody>
-                    <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-heritage-50 text-heritage-600">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-heritage-500/15 text-heritage-300">
                       <Shield aria-hidden className="h-5 w-5" />
                     </span>
                     <CardTitle as="h3">
@@ -141,7 +141,7 @@ export function SquadShowcase({
                         locale,
                         `${routePaths.players}/${player.slug}`,
                       )}
-                      className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface shadow-card transition-[transform,box-shadow,border-color] duration-500 ease-sg-out hover:-translate-y-1 hover:border-heritage-300 hover:shadow-raised"
+                      className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface shadow-card transition-[transform,box-shadow,border-color] duration-500 ease-sg-out hover:-translate-y-1 hover:border-heritage-500/60 hover:shadow-raised"
                     >
                       <div className="relative">
                         <MediaImage

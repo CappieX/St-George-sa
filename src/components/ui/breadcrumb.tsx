@@ -48,7 +48,7 @@ export function Breadcrumb({ items, label, className }: BreadcrumbProps) {
               {item.href && !isLast ? (
                 <Link
                   href={item.href}
-                  className="rounded-xs text-muted transition-colors duration-300 ease-sg-out hover:text-heritage-600"
+                  className="rounded-xs text-muted transition-colors duration-300 ease-sg-out hover:text-club-400"
                 >
                   {item.label}
                 </Link>

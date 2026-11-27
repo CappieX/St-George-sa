@@ -1,4 +1,5 @@
 export { Container } from "./container";
+export { BackgroundLayer } from "./background-layer";
 export {
   Button,
   buttonClass,

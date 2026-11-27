@@ -31,6 +31,7 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
   const match = getMatchById(id);
   return buildMetadata({
+    locale,
     title: resolveLocalized(match?.title, locale) ?? dict.nav.matches,
     path: `${routePaths.matches}/${id}`,
   });

@@ -13,9 +13,9 @@ const tones: Record<BadgeTone, string> = {
   neutral: "bg-surface-muted text-foreground",
   heritage: "bg-heritage-500 text-ivory-50",
   yellow: "bg-club-400 text-charcoal-900",
-  gold: "bg-gold-500/15 text-gold-700",
+  gold: "bg-gold-500/15 text-gold-300",
   outline: "border border-border text-muted",
-  ink: "bg-charcoal-900 text-ivory-100",
+  ink: "bg-charcoal-900/80 text-ivory-100 ring-1 ring-ivory-100/15 backdrop-blur-sm",
 };
 
 type BadgeProps = HTMLAttributes<HTMLSpanElement> & {

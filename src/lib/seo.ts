@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { locales } from "@/i18n/config";
+import { locales, type Locale } from "@/i18n/config";
 import { localePath } from "./routes";
 
 type BuildMetadataArgs = {
@@ -9,6 +9,7 @@ type BuildMetadataArgs = {
    * template (used by the homepage, whose title is already the club name).
    */
   title: Metadata["title"];
+  locale: Locale;
   description?: string;
   /** Locale-neutral path, e.g. `/news` or `/news/{slug}`. */
   path?: string;
@@ -23,16 +24,42 @@ type BuildMetadataArgs = {
  */
 export function buildMetadata({
   title,
+  locale,
   description,
   path = "",
 }: BuildMetadataArgs): Metadata {
   const languages = Object.fromEntries(
     locales.map((locale) => [locale, localePath(locale, path)]),
   );
+  const canonical = localePath(locale, path);
+  const titleText =
+    typeof title === "string"
+      ? title
+      : title && typeof title === "object" && "absolute" in title
+        ? title.absolute
+        : title && typeof title === "object" && "default" in title
+          ? title.default
+          : undefined;
+  const image = "/brand/hero-stadium-lion.png";
 
   return {
     title,
     ...(description ? { description } : {}),
-    alternates: { languages },
+    alternates: { canonical, languages },
+    openGraph: {
+      ...(titleText ? { title: titleText } : {}),
+      ...(description ? { description } : {}),
+      type: "website",
+      locale: locale === "am" ? "am_ET" : "en_US",
+      url: canonical,
+      siteName: "Saint George FC",
+      images: [image],
+    },
+    twitter: {
+      card: "summary_large_image",
+      ...(titleText ? { title: titleText } : {}),
+      ...(description ? { description } : {}),
+      images: [image],
+    },
   };
 }

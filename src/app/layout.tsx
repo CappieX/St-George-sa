@@ -1,7 +1,9 @@
 import type { Metadata, Viewport } from "next";
 import { Manrope, Noto_Sans_Ethiopic } from "next/font/google";
 import "./globals.css";
+import { BackgroundLayer } from "@/components/ui";
 import { defaultLocale, localeMeta } from "@/i18n/config";
+import { siteUrl } from "@/lib/site";
 
 /**
  * Type pairing for the Saint George FC design system:
@@ -23,6 +25,7 @@ const notoEthiopic = Noto_Sans_Ethiopic({
 const meta = localeMeta[defaultLocale];
 
 export const metadata: Metadata = {
+  metadataBase: siteUrl,
   title: {
     default: "ቅዱስ ጊዮርጊስ ስፖርት ክለብ",
     template: "%s · ቅዱስ ጊዮርጊስ",
@@ -55,7 +58,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       dir={meta.dir}
       className={`${manrope.variable} ${notoEthiopic.variable} h-full antialiased`}
     >
-      <body className="flex min-h-full flex-col bg-background text-foreground">
+      {/* `body` carries no background: the page canvas is painted by `html`
+          (globals.css) so the fixed BackgroundLayer at z-index -10 stays visible. */}
+      <body className="flex min-h-full flex-col text-foreground">
+        <BackgroundLayer />
         {children}
       </body>
     </html>

@@ -113,7 +113,7 @@ function ContactFormInstance({
           className={cn(
             "items-start gap-4 p-8",
             showSuccess
-              ? "border-club-300 bg-club-50"
+              ? "border-club-400/40 bg-club-400/10"
               : "border-dashed bg-surface-muted",
           )}
         >
@@ -122,7 +122,7 @@ function ContactFormInstance({
               "flex h-12 w-12 items-center justify-center rounded-pill",
               showSuccess
                 ? "bg-club-400 text-charcoal-900"
-                : "bg-heritage-50 text-heritage-500",
+                : "bg-heritage-500/15 text-heritage-300",
             )}
           >
             {showSuccess ? (
@@ -150,7 +150,7 @@ function ContactFormInstance({
           {showGenericError ? (
             <p
               role="alert"
-              className="flex items-start gap-3 rounded-md border border-heritage-300 bg-heritage-50 px-4 py-3 text-body-sm text-heritage-700"
+              className="flex items-start gap-3 rounded-md border border-heritage-500/40 bg-heritage-500/12 px-4 py-3 text-body-sm text-heritage-200"
             >
               <AlertTriangle aria-hidden className="mt-0.5 h-4 w-4 shrink-0" />
               {dict.contact.errorBody}
@@ -167,7 +167,7 @@ function ContactFormInstance({
                   className="text-caption font-semibold uppercase tracking-[0.1em] text-muted"
                 >
                   {field.label}
-                  <span aria-hidden className="ml-1 text-heritage-500">
+                  <span aria-hidden className="ml-1 text-heritage-400">
                     *
                   </span>
                 </label>
@@ -184,7 +184,7 @@ function ContactFormInstance({
                   className={inputClass}
                 />
                 {message ? (
-                  <p id={errorId} role="alert" className="text-caption text-heritage-600">
+                  <p id={errorId} role="alert" className="text-caption text-club-400">
                     {message}
                   </p>
                 ) : null}
@@ -198,7 +198,7 @@ function ContactFormInstance({
               className="text-caption font-semibold uppercase tracking-[0.1em] text-muted"
             >
               {dict.contact.messageLabel}
-              <span aria-hidden className="ml-1 text-heritage-500">
+              <span aria-hidden className="ml-1 text-heritage-400">
                 *
               </span>
             </label>
@@ -214,7 +214,7 @@ function ContactFormInstance({
               className={cn(inputClass, "min-h-36 resize-y")}
             />
             {errorFor("message") ? (
-              <p id="message-error" role="alert" className="text-caption text-heritage-600">
+              <p id="message-error" role="alert" className="text-caption text-club-400">
                 {errorFor("message")}
               </p>
             ) : null}

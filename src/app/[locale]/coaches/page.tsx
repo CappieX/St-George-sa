@@ -25,6 +25,7 @@ export async function generateMetadata({
   const locale = toLocale(segment);
   const dict = getDictionary(locale);
   return buildMetadata({
+    locale,
     title: dict.nav.coaches,
     description: dict.coaches.description,
     path: routePaths.coaches,
@@ -102,7 +103,7 @@ export default async function CoachesPage({
             </ul>
           ) : (
             <Card className="items-center gap-4 border-dashed p-12 text-center">
-              <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-50 text-heritage-500">
+              <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-500/15 text-heritage-300">
                 <UserCog aria-hidden className="h-6 w-6" />
               </span>
               <Badge tone="outline">{dict.verification.missing}</Badge>

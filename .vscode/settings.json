@@ -1,0 +1,8 @@
+{
+  // This project is developed in environments without outbound access to
+  // json.schemastore.org, so the editor's automatic schema fetch for
+  // `package.json` fails with "Problems loading reference ... ENOTFOUND".
+  // Disabling the download silences that false positive; local validation
+  // (TypeScript, ESLint, `npm run build`) is unaffected.
+  "json.schemaDownload.enable": false
+}

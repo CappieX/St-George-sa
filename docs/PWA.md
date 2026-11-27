@@ -21,9 +21,8 @@ needed. It:
 - Uses network-first navigation for an explicit list of public locale routes.
 - Caches a page only when the server marks it `X-PWA-Cacheable: public` and
   its response is a successful HTML response without private/no-store caching
-  directives. Next.js may mark dynamically rendered public pages `no-store`
-  for its HTTP cache; only the explicitly marked routes are then stored in the
-  app's separate Cache Storage for offline reading.
+  directives. `next.config.ts` marks those pages as public and revalidatable;
+  any route still returned with `no-store` is deliberately not cached.
 - Excludes query-string routes, search, membership, contact, management, APIs,
   non-GET requests and all cross-origin resources.
 - Uses a bounded public page cache (80 entries), with a bilingual offline
@@ -58,3 +57,12 @@ Installation and offline smoke testing should be repeated on physical Android
 Chrome and iOS Safari devices before release. Local browser automation can
 verify the manifest, worker and cache policy, but cannot certify native
 installation on every mobile OS version.
+
+## Validation performed
+
+The production build was linted, type-checked and built successfully. In a
+desktop Chromium browser on localhost, the manifest loaded, the worker
+activated, all four icon endpoints returned `200`, a public homepage survived
+an offline reload, and an uncached public route displayed the bilingual offline
+fallback. Membership and query-string search pages were confirmed absent from
+the public page cache. Physical Android/iOS installation was not tested.

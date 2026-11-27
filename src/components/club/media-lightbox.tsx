@@ -16,7 +16,7 @@ type MediaLightboxProps = {
 };
 
 const controlClass =
-  "inline-flex h-10 w-10 items-center justify-center rounded-pill border border-border text-foreground transition-colors duration-300 ease-sg-out hover:border-heritage-400 hover:text-heritage-600 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-heritage-500";
+  "inline-flex h-10 w-10 items-center justify-center rounded-pill border border-border text-foreground transition-colors duration-300 ease-sg-out hover:border-heritage-400 hover:text-club-400 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-heritage-500";
 
 /**
  * MediaLightbox — the interactive media archive.

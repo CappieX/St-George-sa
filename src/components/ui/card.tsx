@@ -12,7 +12,7 @@ export function Card({ interactive = false, className, ...props }: CardProps) {
       className={cn(
         "group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface shadow-card",
         interactive &&
-          "transition-[transform,box-shadow,border-color] duration-500 ease-sg-out hover:-translate-y-1 hover:border-heritage-300 hover:shadow-raised",
+          "transition-[transform,box-shadow,border-color] duration-500 ease-sg-out hover:-translate-y-1 hover:border-heritage-500/60 hover:shadow-raised",
         className,
       )}
       {...props}

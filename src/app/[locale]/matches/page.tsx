@@ -23,6 +23,7 @@ export async function generateMetadata({
   const locale = toLocale(segment);
   const dict = getDictionary(locale);
   return buildMetadata({
+    locale,
     title: dict.nav.matches,
     description: dict.common.snapshotNotice,
     path: routePaths.matches,

@@ -1,5 +1,29 @@
 # Testing Report
 
+## Phase 7 — Progressive Web App (2026-11-27)
+
+Executed against the production build (`npm run build` then
+`npm run start -- --hostname 127.0.0.1 --port 4311`).
+
+| Check | Command / action | Result |
+| --- | --- | --- |
+| Lint | `npm run lint` | clean |
+| Types | `npx tsc --noEmit` | clean |
+| Production build | `npm run build` | success |
+| Service worker syntax | `node --check public/sw.js` | clean |
+| Manifest | Browser fetch of `/manifest.webmanifest` | `200`, standalone, `/am` start URL |
+| Install icons | Production endpoint checks | All 4 PNG icon paths returned `200` |
+| Worker | Browser registration | Active and controlling the page |
+| Public offline page | Browser Cache Storage | `/am` cached and available after an offline reload |
+| Uncached offline route | Navigate to `/am/club` with network disabled | Bilingual offline fallback rendered |
+| Restricted route policy | Visit `/am/membership` and `/am/search?q=member` | Neither route entered the public page cache |
+| Cache headers | Production homepage response | `X-PWA-Cacheable: public`; `Cache-Control: public, max-age=0, must-revalidate` |
+
+This was a desktop Chromium browser test using localhost. Native installation
+was **not** tested on a physical Android or iOS device. Repeat the install and
+offline checks on Android Chrome and iOS Safari before release; see
+`docs/PWA.md` for platform-specific limitations.
+
 ## Phase 6 — functionality (2026-11-27)
 
 Executed against the production build (`next build` then `next start -p 4311`).

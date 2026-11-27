@@ -17,6 +17,8 @@
 
 /** Public configuration safe to read from Client Components. */
 export type ClientEnv = {
+  /** Public canonical website origin used by metadata and social previews. */
+  siteUrl: string | null;
   /** Supabase project URL (shared with the server). */
   supabaseUrl: string | null;
   /** Supabase publishable/anon key — public by design, constrained by RLS. */
@@ -48,8 +50,15 @@ let cached: ClientEnv | null = null;
 export function getClientEnv(): ClientEnv {
   if (cached) return cached;
 
+  const siteUrl = read(process.env.NEXT_PUBLIC_SITE_URL);
   const supabaseUrl = read(process.env.NEXT_PUBLIC_SUPABASE_URL);
   const supabaseAnonKey = read(process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY);
+
+  if (siteUrl && !isAbsoluteUrl(siteUrl)) {
+    throw new Error(
+      "Invalid public environment — NEXT_PUBLIC_SITE_URL must be a valid URL.",
+    );
+  }
 
   if (supabaseUrl && !isAbsoluteUrl(supabaseUrl)) {
     throw new Error(
@@ -57,7 +66,7 @@ export function getClientEnv(): ClientEnv {
     );
   }
 
-  cached = { supabaseUrl, supabaseAnonKey };
+  cached = { siteUrl, supabaseUrl, supabaseAnonKey };
   return cached;
 }
 

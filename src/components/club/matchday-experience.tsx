@@ -59,7 +59,7 @@ export function MatchdayExperience({
   return (
     <section
       id="matchday"
-      className={cn("bg-background py-section", className)}
+      className={cn("py-section", className)}
     >
       <Container size="wide" className="flex flex-col gap-12">
         <SectionHeading
@@ -82,7 +82,7 @@ export function MatchdayExperience({
               <MatchResultCard match={fixture} locale={locale} variant="feature" />
             ) : (
               <Card className="items-center justify-center gap-4 border-dashed p-12 text-center">
-                <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-50 text-heritage-500">
+                <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-500/15 text-heritage-300">
                   <Radio aria-hidden className="h-6 w-6" />
                 </span>
                 <h3 className="font-display text-title-sm font-semibold text-foreground">
@@ -124,7 +124,7 @@ export function MatchdayExperience({
               <div className="flex flex-col gap-4 rounded-xl border border-border bg-surface p-6 shadow-card">
                 <div className="flex items-start justify-between gap-3">
                   <div className="flex flex-col gap-1">
-                    <span className="text-micro font-semibold uppercase tracking-[0.16em] text-heritage-600">
+                    <span className="text-micro font-semibold uppercase tracking-[0.16em] text-club-400">
                       {dict.matchday.competition}
                     </span>
                     <h3 className="font-display text-title-sm font-semibold text-foreground">
@@ -163,7 +163,7 @@ export function MatchdayExperience({
                         key={`${row.position}-${row.club}`}
                         className={cn(
                           "border-t border-border",
-                          row.isOwnClub && "bg-heritage-50",
+                          row.isOwnClub && "bg-heritage-500/12",
                         )}
                       >
                         <td className="py-2 text-start tabular-nums text-muted">
@@ -173,7 +173,7 @@ export function MatchdayExperience({
                           className={cn(
                             "py-2 text-start",
                             row.isOwnClub
-                              ? "font-semibold text-heritage-700"
+                              ? "font-semibold text-club-400"
                               : "text-foreground",
                           )}
                         >
@@ -185,7 +185,7 @@ export function MatchdayExperience({
                         <td
                           className={cn(
                             "py-2 text-end font-semibold tabular-nums",
-                            row.isOwnClub ? "text-heritage-700" : "text-foreground",
+                            row.isOwnClub ? "text-club-400" : "text-foreground",
                           )}
                         >
                           {row.points ?? "–"}

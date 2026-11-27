@@ -22,6 +22,7 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
   const player = getPlayerBySlug(slug);
   return buildMetadata({
+    locale,
     title: resolveLocalized(player?.name, locale) ?? dict.nav.teams,
     description: player?.position ?? undefined,
     path: `${routePaths.players}/${slug}`,

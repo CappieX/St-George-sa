@@ -13,6 +13,7 @@ export async function generateMetadata({
   const locale = toLocale(segment);
   const dict = getDictionary(locale);
   return buildMetadata({
+    locale,
     title: dict.nav.news,
     description: dict.journal.description,
     path: routePaths.news,

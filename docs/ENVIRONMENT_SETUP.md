@@ -58,7 +58,7 @@ All server variables are optional. Read them through `getServerEnv()`.
 | `GROQ_BASE_URL` | `https://api.groq.com/openai/v1` | Override only if proxying. |
 | `OPENAI_BASE_URL` | `https://api.openai.com/v1` | Override only if proxying. |
 | `GEMINI_BASE_URL` | `https://generativelanguage.googleapis.com/v1beta` | Override only if proxying. |
-| `SANJAW_GROQ_MODEL` | `llama-3.3-70b-versatile` | Groq model id. |
+| `SANJAW_GROQ_MODEL` | `openai/gpt-oss-120b` | Groq model id. Must be a model the key can access — see below. |
 | `SANJAW_OPENAI_MODEL` | `gpt-4o-mini` | OpenAI model id. |
 | `SANJAW_GEMINI_MODEL` | `gemini-1.5-flash` | Gemini model id. |
 
@@ -83,6 +83,34 @@ which answers only from the club knowledge base.
 
 Provider order is resolved in `src/features/sanjaw/config`. Unlisted real
 providers are appended so a configured key is never silently ignored.
+
+#### Verifying that live answers are actually live
+
+A provider that is configured but *failing* does not surface an error: the
+router falls through the chain and the built-in local provider always answers
+last, so the chat keeps working with archive-only replies. Check the real state
+with:
+
+```bash
+curl -s http://localhost:3000/api/sanjaw/chat | jq '.live, .providers[]'
+```
+
+`live: true` means at least one real provider is configured and healthy. If a
+provider is `configured: true` but degrades, `lastError` (in-memory, per
+process) holds the upstream message.
+
+The most common cause of a silent fallback is a **model id the key cannot
+access** — the upstream API then returns `404 model_not_found`. List the models
+your key can use:
+
+```bash
+curl -s -H "Authorization: Bearer $GROQ_API_KEY" \
+  https://api.groq.com/openai/v1/models | jq -r '.data[].id'
+```
+
+If `SANJAW_GROQ_MODEL` is set in the deployment environment, it overrides the
+compiled default in `src/features/sanjaw/config` — update it there too, then
+redeploy so the new value is picked up.
 
 #### Supabase (server-side)
 

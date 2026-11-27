@@ -47,7 +47,7 @@ export function MediaGallery({
   const visible = assets.slice(0, limit);
 
   return (
-    <section id={id} className={cn("bg-background py-section", className)}>
+    <section id={id} className={cn("py-section", className)}>
       <Container size="wide" className="flex flex-col gap-12">
         <SectionHeading
           eyebrow={dict.gallery.eyebrow}

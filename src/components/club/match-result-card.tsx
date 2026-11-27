@@ -57,7 +57,7 @@ export function MatchResultCard({
     <span
       className={cn(
         "text-body font-semibold",
-        side === teamSide ? "text-heritage-600" : "text-foreground",
+        side === teamSide ? "text-club-400" : "text-foreground",
       )}
     >
       {name ?? dict.common.unknown}
@@ -69,7 +69,7 @@ export function MatchResultCard({
       <article
         aria-label={title ?? undefined}
         className={cn(
-          "flex items-center gap-4 rounded-lg border border-border bg-surface px-4 py-3 transition-colors duration-300 ease-sg-out hover:border-heritage-300",
+          "flex items-center gap-4 rounded-lg border border-border bg-surface px-4 py-3 transition-colors duration-300 ease-sg-out hover:border-heritage-500/60",
           className,
         )}
       >
@@ -102,7 +102,7 @@ export function MatchResultCard({
     <article
       aria-label={title ?? undefined}
       className={cn(
-        "overflow-hidden rounded-xl border border-border bg-surface shadow-card",
+        "overflow-hidden rounded-xl border border-border bg-surface shadow-glow-gold",
         className,
       )}
     >
@@ -124,7 +124,7 @@ export function MatchResultCard({
               {dict.matchday.home}
             </span>
           </div>
-          <span className="shrink-0 font-display text-display-sm font-extrabold tabular-nums tracking-[-0.02em] text-charcoal-900">
+          <span className="shrink-0 font-display text-display-sm font-extrabold tabular-nums tracking-[-0.02em] text-foreground">
             {score ?? dict.matchday.toBeConfirmed}
           </span>
           <div className="flex min-w-0 flex-1 flex-col items-end gap-1 text-right">
@@ -138,7 +138,7 @@ export function MatchResultCard({
         <dl className="flex flex-col gap-2 border-t border-border pt-5 text-body-sm text-muted">
           {datePrimary ? (
             <div className="flex items-center gap-2">
-              <Clock aria-hidden className="h-4 w-4 shrink-0 text-heritage-500" />
+              <Clock aria-hidden className="h-4 w-4 shrink-0 text-heritage-400" />
               <dt className="sr-only">{dict.matchday.kickoff}</dt>
               <dd>
                 {datePrimary}
@@ -150,14 +150,14 @@ export function MatchResultCard({
           ) : null}
           {venue ? (
             <div className="flex items-center gap-2">
-              <MapPin aria-hidden className="h-4 w-4 shrink-0 text-heritage-500" />
+              <MapPin aria-hidden className="h-4 w-4 shrink-0 text-heritage-400" />
               <dt className="sr-only">{dict.matchday.stadium}</dt>
               <dd>{venue}</dd>
             </div>
           ) : null}
           {kickoff ? (
             <div className="flex items-center gap-2">
-              <Clock aria-hidden className="h-4 w-4 shrink-0 text-heritage-500" />
+              <Clock aria-hidden className="h-4 w-4 shrink-0 text-heritage-400" />
               <dt className="sr-only">{dict.matchday.kickoff}</dt>
               <dd>{kickoff}</dd>
             </div>

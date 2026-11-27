@@ -19,7 +19,13 @@ const cacheableLocaleRouteTrees = [
 const pwaCacheHeaders = ["am", "en"].flatMap((locale) =>
   [...cacheableLocaleRoutes, ...cacheableLocaleRouteTrees].map((path) => ({
     source: `/${locale}${path}`,
-    headers: [{ key: "X-PWA-Cacheable", value: "public" }],
+    headers: [
+      { key: "X-PWA-Cacheable", value: "public" },
+      {
+        key: "Cache-Control",
+        value: "public, max-age=0, must-revalidate",
+      },
+    ],
   })),
 );
 

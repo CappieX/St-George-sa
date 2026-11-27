@@ -15,7 +15,7 @@ export function Chip({ active = false, className, type = "button", ...props }: C
         "inline-flex h-9 items-center rounded-pill border px-4 text-caption font-semibold transition-colors duration-300 ease-sg-out",
         active
           ? "border-heritage-500 bg-heritage-500 text-ivory-50"
-          : "border-border bg-surface text-foreground hover:border-heritage-300 hover:text-heritage-600",
+          : "border-border bg-surface text-foreground hover:border-heritage-500/60 hover:text-club-400",
         className,
       )}
       {...props}

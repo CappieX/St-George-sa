@@ -16,6 +16,7 @@ export async function generateMetadata({
   const locale = toLocale(segment);
   const dict = getDictionary(locale);
   return buildMetadata({
+    locale,
     title: dict.standings.title,
     description: dict.standings.description,
     path: routePaths.standings,
@@ -42,7 +43,7 @@ export default async function StandingsPage({
         description={dict.standings.description}
       />
 
-      <section className="bg-background py-section">
+      <section className="py-section">
         <Container size="wide" className="flex flex-col gap-6">
           {standingsRows.length > 0 ? (
             <>
@@ -101,7 +102,7 @@ export default async function StandingsPage({
                         key={`${row.position}-${row.club}`}
                         className={cn(
                           "border-t border-border",
-                          row.isOwnClub && "bg-heritage-50",
+                          row.isOwnClub && "bg-heritage-500/12",
                         )}
                       >
                         <td className="px-3 py-3 text-start tabular-nums text-muted">
@@ -111,7 +112,7 @@ export default async function StandingsPage({
                           className={cn(
                             "px-3 py-3 text-start",
                             row.isOwnClub
-                              ? "font-semibold text-heritage-700"
+                              ? "font-semibold text-club-400"
                               : "text-foreground",
                           )}
                         >
@@ -142,7 +143,7 @@ export default async function StandingsPage({
                           className={cn(
                             "px-3 py-3 text-end font-semibold tabular-nums",
                             row.isOwnClub
-                              ? "text-heritage-700"
+                              ? "text-club-400"
                               : "text-foreground",
                           )}
                         >
@@ -160,7 +161,7 @@ export default async function StandingsPage({
             </>
           ) : (
             <Card className="items-center gap-4 border-dashed p-12 text-center">
-              <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-50 text-heritage-500">
+              <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-500/15 text-heritage-300">
                 <Table2 aria-hidden className="h-6 w-6" />
               </span>
               <Badge tone="outline">{dict.verification.missing}</Badge>

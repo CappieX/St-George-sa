@@ -33,6 +33,7 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
   const team = getTeamBySlug(slug);
   return buildMetadata({
+    locale,
     title: resolveLocalized(team?.name, locale) ?? dict.nav.teams,
     description: dict.squad.description,
     path: `${routePaths.teams}/${slug}`,
@@ -94,7 +95,7 @@ export default async function TeamPage({
                           locale,
                           `${routePaths.players}/${player.slug}`,
                         )}
-                        className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface shadow-card transition-[transform,box-shadow,border-color] duration-500 ease-sg-out hover:-translate-y-1 hover:border-heritage-300 hover:shadow-raised"
+                        className="group relative flex flex-col overflow-hidden rounded-xl border border-border bg-surface shadow-card transition-[transform,box-shadow,border-color] duration-500 ease-sg-out hover:-translate-y-1 hover:border-heritage-500/60 hover:shadow-raised"
                       >
                         <div className="relative">
                           <MediaImage

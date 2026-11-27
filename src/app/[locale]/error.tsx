@@ -29,9 +29,9 @@ export default function HomeError({
   }, [error]);
 
   return (
-    <div className="flex flex-1 items-center justify-center bg-background py-section">
+    <div className="flex flex-1 items-center justify-center py-section">
       <Container size="narrow" className="flex flex-col items-center gap-6 text-center">
-        <span className="flex h-16 w-16 items-center justify-center rounded-pill bg-heritage-50 text-heritage-500">
+        <span className="flex h-16 w-16 items-center justify-center rounded-pill bg-heritage-500/15 text-heritage-300">
           <ShieldAlert aria-hidden className="h-7 w-7" />
         </span>
         <ClubCrest className="h-8 w-auto opacity-60" decorative />

@@ -35,7 +35,7 @@ export function RelatedLinks({
   return (
     <section className={cn("bg-surface py-section", className)}>
       <Container size="wide" className="flex flex-col gap-6">
-        <h2 className="text-micro font-semibold uppercase tracking-[0.18em] text-heritage-600">
+        <h2 className="text-micro font-semibold uppercase tracking-[0.18em] text-club-400">
           {dict.actions.explore}
         </h2>
         <div className="flex flex-wrap gap-3">

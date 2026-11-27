@@ -14,7 +14,7 @@ type SectionHeadingProps = {
 };
 
 const toneClasses = {
-  light: { eyebrow: "text-heritage-600", title: "text-charcoal-900", body: "text-muted" },
+  light: { eyebrow: "text-club-400", title: "text-foreground", body: "text-muted" },
   dark: { eyebrow: "text-club-400", title: "text-ivory-50", body: "text-charcoal-100/80" },
   inherit: { eyebrow: "", title: "", body: "" },
 } as const;

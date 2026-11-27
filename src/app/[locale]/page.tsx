@@ -22,6 +22,7 @@ export async function generateMetadata({
   const locale = toLocale(segment);
   const dict = getDictionary(locale);
   return buildMetadata({
+    locale,
     title: { absolute: dict.brand.fullName },
     description: dict.footer.tagline,
     path: routePaths.home,

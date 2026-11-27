@@ -88,7 +88,7 @@ export function StaffProfile({
       <div className="flex flex-col gap-6">
         <header className="flex flex-col gap-2">
           {member.role ? (
-            <span className="text-micro font-semibold uppercase tracking-[0.18em] text-heritage-600">
+            <span className="text-micro font-semibold uppercase tracking-[0.18em] text-club-400">
               {member.role}
             </span>
           ) : null}
@@ -117,7 +117,7 @@ export function StaffProfile({
                   {entry.href ? (
                     <Link
                       href={entry.href}
-                      className="rounded-xs text-heritage-600 underline-offset-4 hover:underline"
+                      className="rounded-xs text-club-400 underline-offset-4 hover:underline"
                     >
                       {entry.value}
                     </Link>

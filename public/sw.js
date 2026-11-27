@@ -1,5 +1,5 @@
 /* Saint George FC public-content service worker. */
-const VERSION = "v2";
+const VERSION = "v3";
 const PAGE_CACHE = `sgfc-public-pages-${VERSION}`;
 const ASSET_CACHE = `sgfc-public-assets-${VERSION}`;
 const OFFLINE_CACHE = `sgfc-offline-${VERSION}`;
@@ -147,7 +147,7 @@ function isExplicitlyPublic(response) {
     response.headers.get("X-PWA-Cacheable") === "public" &&
     !response.headers.has("Set-Cookie") &&
     response.headers.get("Vary") !== "*" &&
-    !/\bprivate\b/i.test(cacheControl)
+    !/\b(?:private|no-store)\b/i.test(cacheControl)
   );
 }
 

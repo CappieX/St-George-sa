@@ -29,6 +29,7 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
   const article = getNewsArticleBySlug(slug);
   return buildMetadata({
+    locale,
     title: resolveLocalized(article?.title, locale) ?? dict.nav.news,
     description: excerpt(resolveLocalized(article?.body, locale), 160),
     path: `${routePaths.news}/${slug}`,

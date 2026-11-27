@@ -188,7 +188,7 @@ const am = {
   },
   fact: {
     founded: "የተመሠረተ",
-    home: "የቤት ሜዳ",
+    home: "አዲስ አበባ ስታዲየም",
     supporters: "ደጋፊዎች",
   },
   identity: {

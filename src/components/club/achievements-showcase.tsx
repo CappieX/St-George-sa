@@ -40,7 +40,7 @@ export function AchievementsShowcase({
   const dict = getDictionary(locale);
 
   return (
-    <section id={id} className={cn("bg-background py-section", className)}>
+    <section id={id} className={cn("py-section", className)}>
       <Container size="wide" className="flex flex-col gap-12">
         <SectionHeading
           eyebrow={dict.achievements.eyebrow}
@@ -56,7 +56,7 @@ export function AchievementsShowcase({
               return (
                 <Card key={honour.id}>
                   <CardBody>
-                    <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-gold-500/15 text-gold-700">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-lg bg-gold-500/15 text-gold-300">
                       <Trophy aria-hidden className="h-5 w-5" />
                     </span>
                     <CardMeta>
@@ -83,7 +83,7 @@ export function AchievementsShowcase({
           </div>
         ) : (
           <Card className="items-center gap-4 border-dashed p-12 text-center">
-            <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-50 text-heritage-500">
+            <span className="flex h-14 w-14 items-center justify-center rounded-pill bg-heritage-500/15 text-heritage-300">
               <Trophy aria-hidden className="h-6 w-6" />
             </span>
             <Badge tone="outline">{dict.verification.missing}</Badge>

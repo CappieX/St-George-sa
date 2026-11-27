@@ -169,10 +169,10 @@ export function PwaManager({ locale }: PwaManagerProps) {
   return (
     <aside
       aria-live="polite"
-      className="fixed bottom-[calc(env(safe-area-inset-bottom)+5.5rem)] right-4 z-40 flex max-w-[min(22rem,calc(100vw-2rem))] flex-col gap-2"
+      className="fixed right-4 bottom-[var(--bottom-chrome-prompt)] z-40 flex max-w-[min(22rem,calc(100vw-2rem))] flex-col gap-2 lg:right-6 lg:bottom-[6.75rem]"
     >
       {waitingWorker && (
-        <div className="flex items-center gap-3 rounded-xl border border-ivory-300 bg-surface p-3 text-foreground shadow-raised">
+        <div className="flex items-center gap-3 rounded-xl border border-border bg-surface p-3 text-foreground shadow-raised">
           <p className="flex-1 text-body-sm">{dict.pwa.updateAvailable}</p>
           <button
             type="button"
@@ -218,7 +218,7 @@ export function PwaManager({ locale }: PwaManagerProps) {
           role="dialog"
           aria-modal="true"
           aria-labelledby="pwa-ios-title"
-          className="rounded-xl border border-ivory-300 bg-surface p-4 text-foreground shadow-raised"
+          className="rounded-xl border border-border bg-surface p-4 text-foreground shadow-raised"
         >
           <div className="flex items-start gap-3">
             <div className="flex-1">

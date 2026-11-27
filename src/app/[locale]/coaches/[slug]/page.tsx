@@ -22,6 +22,7 @@ export async function generateMetadata({
   const dict = getDictionary(locale);
   const member = getStaffBySlug(slug);
   return buildMetadata({
+    locale,
     title:
       resolveLocalized(member?.name, locale) ?? dict.nav.coaches,
     path: `${routePaths.coaches}/${slug}`,
