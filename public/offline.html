@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="am">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#B51F2B" />
+    <title>ከመስመር ውጭ · Saint George FC</title>
+    <style>
+      :root {
+        color-scheme: light;
+        font-family: system-ui, sans-serif;
+        background: #faf6ec;
+        color: #17171a;
+      }
+      body {
+        box-sizing: border-box;
+        display: grid;
+        min-height: 100svh;
+        margin: 0;
+        padding: 2rem 1.25rem;
+        place-items: center;
+      }
+      main {
+        width: min(100%, 34rem);
+        padding: 2rem;
+        border: 1px solid #e7dcc8;
+        border-radius: 1.25rem;
+        background: #fff;
+        box-shadow: 0 1rem 2rem rgb(23 23 26 / 10%);
+        text-align: center;
+      }
+      img {
+        width: 5rem;
+        height: 5rem;
+      }
+      h1 {
+        margin: 1.25rem 0 0.5rem;
+        color: #b51f2b;
+        font-size: clamp(1.5rem, 6vw, 2rem);
+      }
+      p {
+        line-height: 1.7;
+      }
+      nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 0.75rem;
+        margin-top: 1.5rem;
+      }
+      a {
+        min-height: 2.75rem;
+        display: inline-flex;
+        align-items: center;
+        padding: 0 1.25rem;
+        border-radius: 999px;
+        background: #b51f2b;
+        color: white;
+        font-weight: 700;
+        text-decoration: none;
+      }
+      a:focus-visible {
+        outline: 3px solid #ffd43b;
+        outline-offset: 3px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/icons/icon-192.png" width="192" height="192" alt="" />
+      <h1>ከመስመር ውጭ ነዎት</h1>
+      <p>
+        ይህ ገጽ አሁን ሊጫን አይችልም። ከዚህ በፊት የተከፈቱ ይፋዊ ገጾች በመሣሪያዎ
+        ላይ ሊገኙ ይችላሉ።
+      </p>
+      <h1 lang="en">You’re offline</h1>
+      <p lang="en">
+        This page is not available right now. Previously opened public pages may
+        still be available on this device.
+      </p>
+      <nav aria-label="Choose a home language">
+        <a href="/am">ወደ መነሻ</a>
+        <a href="/en" lang="en">Home</a>
+      </nav>
+    </main>
+  </body>
+</html>

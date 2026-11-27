@@ -1,26 +1,381 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/*
+ * Saint George FC — original design system.
+ *
+ * The token layer below is the single source of truth for colour, type,
+ * spacing, radius, elevation, breakpoints and motion. Components consume these
+ * tokens only; no component hard-codes a brand value.
+ *
+ * Palette intent:
+ *   heritage red  #B51F2B  — the club's fighting spirit (primary)
+ *   club yellow   #FFD43B  — the golden thread of the crest (secondary)
+ *   charcoal      #17171A  — the pitch at night, the supporting neutral
+ *   ivory         #FAF6EC  — the page, warm and archival
+ */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+@theme {
+  /* ---- Brand: heritage red ------------------------------------------------ */
+  --color-heritage-50: #fcf0f1;
+  --color-heritage-100: #f7dcdf;
+  --color-heritage-200: #eeb6bb;
+  --color-heritage-300: #e08a92;
+  --color-heritage-400: #ce5561;
+  --color-heritage-500: #b51f2b;
+  --color-heritage-600: #9c1a25;
+  --color-heritage-700: #7c141d;
+  --color-heritage-800: #5e0f16;
+  --color-heritage-900: #3f0a0f;
+
+  /* ---- Brand: club yellow -------------------------------------------------- */
+  --color-club-50: #fffae6;
+  --color-club-100: #fff3c2;
+  --color-club-200: #ffe88a;
+  --color-club-300: #ffdd5c;
+  --color-club-400: #ffd43b;
+  --color-club-500: #f0be12;
+  --color-club-600: #c99a0a;
+  --color-club-700: #9c7607;
+  --color-club-800: #6e5305;
+
+  /* ---- Heritage gold (metallic accent) ------------------------------------ */
+  --color-gold-300: #e3c766;
+  --color-gold-500: #c9a227;
+  --color-gold-700: #977618;
+
+  /* ---- Supporting: charcoal ----------------------------------------------- */
+  --color-charcoal-50: #f4f4f5;
+  --color-charcoal-100: #e6e6e9;
+  --color-charcoal-300: #8a8a93;
+  --color-charcoal-500: #55555e;
+  --color-charcoal-700: #3a3a41;
+  --color-charcoal-800: #26262b;
+  --color-charcoal-900: #17171a;
+
+  /* ---- Supporting: ivory --------------------------------------------------- */
+  --color-ivory-50: #fffdf8;
+  --color-ivory-100: #faf6ec;
+  --color-ivory-200: #f3ece0;
+  --color-ivory-300: #e7dcc8;
+  --color-ivory-400: #d9cdb6;
+
+  /* ---- Semantic aliases ---------------------------------------------------- */
+  --color-background: var(--color-ivory-100);
+  --color-surface: #ffffff;
+  --color-surface-muted: var(--color-ivory-200);
+  --color-foreground: var(--color-charcoal-900);
+  --color-muted: #6b6b73;
+  --color-border: #e4dbc9;
+  --color-ring: var(--color-heritage-500);
+  --color-accent: var(--color-club-400);
+
+  /* ---- Typography scale ---------------------------------------------------- */
+  --text-micro: 0.6875rem;
+  --text-micro--line-height: 1rem;
+  --text-micro--letter-spacing: 0.14em;
+  --text-caption: 0.8125rem;
+  --text-caption--line-height: 1.25rem;
+  --text-body-sm: 0.9375rem;
+  --text-body-sm--line-height: 1.5rem;
+  --text-body: 1rem;
+  --text-body--line-height: 1.7rem;
+  --text-body-lg: 1.125rem;
+  --text-body-lg--line-height: 1.9rem;
+  --text-lead: 1.3125rem;
+  --text-lead--line-height: 2.1rem;
+  --text-title-sm: 1.5rem;
+  --text-title-sm--line-height: 1.9rem;
+  --text-title: 1.875rem;
+  --text-title--line-height: 2.2rem;
+  --text-heading: 2.25rem;
+  --text-heading--line-height: 2.5rem;
+  --text-display-sm: 2.75rem;
+  --text-display-sm--line-height: 3rem;
+  --text-display: 3.5rem;
+  --text-display--line-height: 3.6rem;
+  --text-hero: clamp(2.75rem, 7vw, 6rem);
+  --text-hero--line-height: 1.02;
+
+  /* ---- Spacing rhythm ------------------------------------------------------ */
+  --spacing-gutter: 1.5rem;
+  --spacing-section: 5rem;
+  --spacing-section-lg: 7.5rem;
+
+  /* ---- Radius -------------------------------------------------------------- */
+  --radius-xs: 0.375rem;
+  --radius-sm: 0.625rem;
+  --radius-md: 0.875rem;
+  --radius-lg: 1.25rem;
+  --radius-xl: 1.75rem;
+  --radius-2xl: 2.25rem;
+  --radius-pill: 999px;
+
+  /* ---- Elevation ----------------------------------------------------------- */
+  --shadow-card: 0 1px 2px rgb(23 23 26 / 0.06), 0 12px 32px -16px rgb(23 23 26 / 0.2);
+  --shadow-raised: 0 2px 4px rgb(23 23 26 / 0.08), 0 28px 56px -24px rgb(23 23 26 / 0.3);
+  --shadow-brand: 0 18px 44px -20px rgb(181 31 43 / 0.55);
+  --shadow-inset-gold: inset 0 0 0 1px rgb(201 162 39 / 0.45);
+
+  /* ---- Breakpoints --------------------------------------------------------- */
+  --breakpoint-xs: 24rem;
+  --breakpoint-sm: 40rem;
+  --breakpoint-md: 48rem;
+  --breakpoint-lg: 64rem;
+  --breakpoint-xl: 80rem;
+  --breakpoint-2xl: 96rem;
+
+  /* ---- Motion -------------------------------------------------------------- */
+  --ease-sg-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-sg-in-out: cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-sg-spring: cubic-bezier(0.34, 1.56, 0.64, 1);
+  --animate-reveal-up: reveal-up 0.7s var(--ease-sg-out) both;
+  --animate-fade-in: fade-in 0.6s var(--ease-sg-out) both;
+  --animate-rise: rise 0.9s var(--ease-sg-out) both;
+  --animate-pulse-soft: pulse-soft 3s ease-in-out infinite;
+  --animate-marquee: marquee 34s linear infinite;
 }
 
+/* Fonts are bound to the variables injected by `next/font`, so the utilities
+ * reference the runtime family rather than a static copy. */
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans:
+    var(--font-manrope), var(--font-noto-ethiopic), system-ui, -apple-system,
+    "Segoe UI", sans-serif;
+  --font-display:
+    var(--font-manrope), var(--font-noto-ethiopic), system-ui, sans-serif;
+  --font-ethiopic:
+    var(--font-noto-ethiopic), var(--font-manrope), system-ui, sans-serif;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+@keyframes reveal-up {
+  from {
+    opacity: 0;
+    transform: translateY(1.5rem);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
   }
 }
 
-body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+@keyframes fade-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes rise {
+  from {
+    opacity: 0;
+    transform: translateY(2.5rem) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+/* An intentional dark scope for hero and matchday surfaces. */
+[data-theme="dark"] {
+  --color-background: var(--color-charcoal-900);
+  --color-surface: var(--color-charcoal-800);
+  --color-surface-muted: var(--color-charcoal-700);
+  --color-foreground: var(--color-ivory-100);
+  --color-muted: #a9a9b2;
+  --color-border: #3a3a41;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+
+  body {
+    background-color: var(--color-background);
+    color: var(--color-foreground);
+    font-family: var(--font-sans);
+    font-size: var(--text-body);
+    line-height: var(--text-body--line-height);
+    text-rendering: optimizeLegibility;
+  }
+
+  :lang(am) {
+    font-family: var(--font-ethiopic);
+    line-height: 1.85;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background-color: var(--color-heritage-500);
+    color: var(--color-ivory-50);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-ring);
+    outline-offset: 2px;
+    border-radius: var(--radius-xs);
+  }
+
+  /* Sanjaw motion. The widget sets data-sanjaw-motion so a visitor can pause
+ * or turn motion off even when the operating system allows it, and turn it
+ * back on when the operating system asks for less motion. */
+@keyframes sanjaw-ball {
+  0%,
+  100% {
+    transform: translate(0, 0);
+  }
+  55% {
+    transform: translate(26px, -8px);
+  }
+  78% {
+    transform: translate(26px, -1px);
+  }
+}
+
+@keyframes sanjaw-flood {
+  0%,
+  100% {
+    opacity: 0.28;
+  }
+  50% {
+    opacity: 0.62;
+  }
+}
+
+@keyframes sanjaw-panel {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes sanjaw-message {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+@keyframes sanjaw-typing {
+  0%,
+  80%,
+  100% {
+    opacity: 0.25;
+  }
+  40% {
+    opacity: 1;
+  }
+}
+
+.sanjaw-ball {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: sanjaw-ball 2.6s var(--ease-sg-out) infinite;
+  --sanjaw-anim-duration: 2.6s;
+  --sanjaw-anim-count: infinite;
+}
+
+.sanjaw-flood {
+  animation: sanjaw-flood 5.5s ease-in-out infinite;
+  --sanjaw-anim-duration: 5.5s;
+  --sanjaw-anim-count: infinite;
+}
+
+.sanjaw-panel {
+  animation: sanjaw-panel 0.45s var(--ease-sg-out) both;
+  --sanjaw-anim-duration: 0.45s;
+  --sanjaw-anim-count: 1;
+}
+
+.sanjaw-message {
+  animation: sanjaw-message 0.35s var(--ease-sg-out) both;
+  --sanjaw-anim-duration: 0.35s;
+  --sanjaw-anim-count: 1;
+}
+
+.sanjaw-typing {
+  animation: sanjaw-typing 1.1s ease-in-out infinite;
+  --sanjaw-anim-duration: 1.1s;
+  --sanjaw-anim-count: infinite;
+}
+
+[data-sanjaw-motion="off"] .sanjaw-anim {
+  animation: none !important;
+  transition: none !important;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  [data-sanjaw-motion="on"] .sanjaw-anim {
+    animation-duration: var(--sanjaw-anim-duration, 0.45s) !important;
+    animation-iteration-count: var(--sanjaw-anim-count, 1) !important;
+    transition-duration: 180ms !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.001ms !important;
+    }
+  }
+}
+
+@utility club-rule {
+  /* A heritage-red hairline used to separate editorial blocks. */
+  background-image: linear-gradient(
+    to right,
+    var(--color-heritage-500),
+    var(--color-club-400)
+  );
 }

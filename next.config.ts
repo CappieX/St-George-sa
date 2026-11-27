@@ -1,7 +1,43 @@
 import type { NextConfig } from "next";
 
+const cacheableLocaleRoutes = [
+  "",
+  "/club",
+  "/history",
+  "/heritage",
+  "/achievements",
+  "/standings",
+  "/media",
+];
+const cacheableLocaleRouteTrees = [
+  "/news/:path*",
+  "/matches/:path*",
+  "/teams/:path*",
+  "/players/:path*",
+  "/coaches/:path*",
+];
+const pwaCacheHeaders = ["am", "en"].flatMap((locale) =>
+  [...cacheableLocaleRoutes, ...cacheableLocaleRouteTrees].map((path) => ({
+    source: `/${locale}${path}`,
+    headers: [{ key: "X-PWA-Cacheable", value: "public" }],
+  })),
+);
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  async headers() {
+    return pwaCacheHeaders;
+  },
+  images: {
+    // Media is currently rendered from the original capture's remote URLs.
+    // Re-hosting the archived binaries is a later deployment decision.
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "www.stgeorgesa.et",
+        pathname: "/**",
+      },
+    ],
+  },
   experimental: {
     agentFeedback: true,
   },
