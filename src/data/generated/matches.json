@@ -1,0 +1,566 @@
+[
+  {
+    "id": "1",
+    "title": {
+      "am": "1ኛሳምንት | ቅዱስ ጊዮርጊስ ከ ነገሌ አርሲ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019",
+    "matchWeek": null,
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Negele Arsi",
+    "homeScore": 1,
+    "awayScore": 1,
+    "kickoffAt": null,
+    "kickoffLocal": "15:00 EAT, Addis Ababa time",
+    "dateGregorian": "Saturday 10 Oct 2026",
+    "dateEthiopian": "30 Meskerem 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": {
+      "id": "web-image-football-club-event-1-cover-image-1024x0",
+      "kind": "image",
+      "alt": {
+        "am": "1ኛሳምንት  | ቅዱስ ጊዮርጊስ ከ ነገሌ አርሲ",
+        "en": null
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.event/1/cover_image/1024x0",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.event/1/cover_image/1024x0",
+      "recordRef": "football.club.event/1/cover_image"
+    },
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/1",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/1.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "2",
+    "title": {
+      "am": "2ኛ ሳምንት | ቅዱስ ጊዮርጊስ ከ ኢትዮጵያ ቡና",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019",
+    "matchWeek": null,
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Ethiopia Bunna",
+    "homeScore": 1,
+    "awayScore": 2,
+    "kickoffAt": null,
+    "kickoffLocal": "15:00 EAT, Addis Ababa time",
+    "dateGregorian": "Saturday 17 Oct 2026",
+    "dateEthiopian": "7 Tikimt 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታዲየም",
+      "en": null
+    },
+    "coverImage": {
+      "id": "web-image-football-club-event-2-cover-image-512x0",
+      "kind": "image",
+      "alt": {
+        "am": "2ኛ ሳምንት | ቅዱስ ጊዮርጊስ ከ ኢትዮጵያ ቡና",
+        "en": null
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.event/2/cover_image/512x0?unique=f326409",
+      "archivePath": null,
+      "recordRef": "football.club.event/2/cover_image"
+    },
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/2",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/2.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "3",
+    "title": {
+      "am": "3ኛ ሳምንት| ቅዱስ ጊዮርጊስ ከአዳማ ከተማ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 3",
+    "matchWeek": "Match week 3",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Adama Ketema FC",
+    "homeScore": 1,
+    "awayScore": 1,
+    "kickoffAt": null,
+    "kickoffLocal": "15:00 EAT, Addis Ababa time",
+    "dateGregorian": "Thursday 22 Oct 2026",
+    "dateEthiopian": "12 Tikimt 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታዲየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/3",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/3.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "4",
+    "title": {
+      "am": "4ኛ ሳምንት | ቅዱስ ጊዮርጊስ ከ ሸገር ከተማ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Matchweeks 4",
+    "matchWeek": null,
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Shaggar city",
+    "homeScore": 2,
+    "awayScore": 2,
+    "kickoffAt": null,
+    "kickoffLocal": "15:00 EAT, Addis Ababa time",
+    "dateGregorian": "Monday 26 Oct 2026",
+    "dateEthiopian": "16 Tikimt 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/4",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/4.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "5",
+    "title": {
+      "am": "5ኛ ሳምንት |ኢትዮ ኤሌትሪክ ከቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match Weeks 5",
+    "matchWeek": "Match Weeks 5",
+    "status": "completed",
+    "homeTeam": "Ethio Electric SC",
+    "awayTeam": "St. George S.A",
+    "homeScore": 0,
+    "awayScore": 1,
+    "kickoffAt": null,
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Sunday 1 Nov 2026",
+    "dateEthiopian": "22 Tikimt 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/5",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/5.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "6",
+    "title": {
+      "am": "6ኛሳምንት |ቅዱስ ጊዮርጊስ ከ ሀዲያ ሆሳዕና",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match Week 6",
+    "matchWeek": "Match Week 6",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Hadiya Hossana FC",
+    "homeScore": 2,
+    "awayScore": 0,
+    "kickoffAt": null,
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Friday 20 Nov 2026",
+    "dateEthiopian": "11 Hidar 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/6",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/6.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "7",
+    "title": {
+      "am": "7ኛሳምንት| ቅዱስ ጊዮርጊስ ከ ወላይታ ድቻ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 7",
+    "matchWeek": "Match week 7",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Wolaitta Dicha SC",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-11-29T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Sunday 29 Nov 2026",
+    "dateEthiopian": "20 Hidar 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/7",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/7.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "8",
+    "title": {
+      "am": "8ኛ ሳምንት| ቅዱስ ጊዮርጊስ ከ ሀላባ ከተማ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 8",
+    "matchWeek": "Match week 8",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Halaba City F.C",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-11-30T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Monday 30 Nov 2026",
+    "dateEthiopian": "21 Hidar 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/8",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/8.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "9",
+    "title": {
+      "am": "9ኛ ሳምንት | ጋሞ ጨንቻ ከ ቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 9",
+    "matchWeek": "Match week 9",
+    "status": "completed",
+    "homeTeam": "Gamo Chencha FC",
+    "awayTeam": "St. George S.A",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-12-05T15:00:00+03:00",
+    "kickoffLocal": "15:00 EAT, Addis Ababa time",
+    "dateGregorian": "Saturday 5 Dec 2026",
+    "dateEthiopian": "26 Hidar 2019 E.C.",
+    "venue": {
+      "am": "አባያ ካምፓስ ስታዲየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/9",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/9.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "10",
+    "title": {
+      "am": "10ኛ ሳምንት |ሃዋሳ ከተማ ከ ቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 10",
+    "matchWeek": "Match week 10",
+    "status": "completed",
+    "homeTeam": "Hawassa City SC",
+    "awayTeam": "St. George S.A",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-12-09T14:00:00+03:00",
+    "kickoffLocal": "14:00 EAT, Addis Ababa time",
+    "dateGregorian": "Wednesday 9 Dec 2026",
+    "dateEthiopian": "30 Hidar 2019 E.C.",
+    "venue": {
+      "am": "ሀዋሳ ዩኒቨርስቲ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/10",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/10.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "11",
+    "title": {
+      "am": "12ኛ |ሳምንት ሲዳማ ቡና ከ ቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Other",
+    "eventType": "other",
+    "competition": null,
+    "matchWeek": null,
+    "status": "unknown",
+    "homeTeam": null,
+    "awayTeam": null,
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": null,
+    "kickoffLocal": "16:00 EAT",
+    "dateGregorian": "13 Dec 2026",
+    "dateEthiopian": null,
+    "venue": {
+      "am": "ሀዋሳ ዩኒቨርስቲ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/11",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/11.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "12",
+    "title": {
+      "am": "11ኛ |ሳምንት ሲዳማ ቡና ከ ቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 11",
+    "matchWeek": "Match week 11",
+    "status": "completed",
+    "homeTeam": "Sidama Coffee SC",
+    "awayTeam": "St. George S.A",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-12-13T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Sunday 13 Dec 2026",
+    "dateEthiopian": "4 Tahsas 2019 E.C.",
+    "venue": {
+      "am": "ሀዋሳ ዩኒቨርስቲ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/12",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/12.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "13",
+    "title": {
+      "am": "13ኛ ሳምንት |ፋሲል ከነማ ከ ቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 13",
+    "matchWeek": "Match week 13",
+    "status": "completed",
+    "homeTeam": "Fasil Kenema SC",
+    "awayTeam": "St. George S.A",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-12-23T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Wednesday 23 Dec 2026",
+    "dateEthiopian": "14 Tahsas 2019 E.C.",
+    "venue": {
+      "am": "ባህርዳር ኢንተናሽናል. ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/13",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/13.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "14",
+    "title": {
+      "am": "14ኛ ሳምንት |ወልዋሎ አዲግራት ዩኒቨርስቲ ከ ቅዱስ ጊዮርጊስ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 14",
+    "matchWeek": "Match week 14",
+    "status": "completed",
+    "homeTeam": "Welwalo Adigrat University FC",
+    "awayTeam": "St. George S.A",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2026-12-27T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Sunday 27 Dec 2026",
+    "dateEthiopian": "18 Tahsas 2019 E.C.",
+    "venue": {
+      "am": "አዳማ ሳይንስና ቴክኖሎጂ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/14",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/14.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "15",
+    "title": {
+      "am": "15ኛ ሳምንት |ቅዱስ ጊዮርጊስ ከ ኢትዮጵያ መድን",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 15",
+    "matchWeek": "Match week 15",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Ethiopian Insurance FC",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2027-01-01T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Friday 1 Jan 2027",
+    "dateEthiopian": "23 Tahsas 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/15",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/15.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "16",
+    "title": {
+      "am": "16ኛ ሳምንት |ቅዱስ ጊዮርጊስ ከ መቻል",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 16",
+    "matchWeek": "Match week 16",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Mechal Sport Club",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2027-01-09T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Saturday 9 Jan 2027",
+    "dateEthiopian": "1 Tir 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/16",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/16.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "17",
+    "title": {
+      "am": "17ኛ ሳምንት |ቅዱስ ጊዮርጊስ ከ ኢትዮጵያ ንግድ ባንክ",
+      "en": null
+    },
+    "typeLabel": "Match",
+    "eventType": "match",
+    "competition": "CBE Ethiopian Premier League 2019 · Match week 17",
+    "matchWeek": "Match week 17",
+    "status": "completed",
+    "homeTeam": "St. George S.A",
+    "awayTeam": "Sport Association of The Commercial bank of Ethiopia",
+    "homeScore": null,
+    "awayScore": null,
+    "kickoffAt": "2027-01-16T16:00:00+03:00",
+    "kickoffLocal": "16:00 EAT, Addis Ababa time",
+    "dateGregorian": "Saturday 16 Jan 2027",
+    "dateEthiopian": "8 Tir 2019 E.C.",
+    "venue": {
+      "am": "አዲስ አበባ ስታድየም",
+      "en": null
+    },
+    "coverImage": null,
+    "snapshot": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/events/17",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/events/17.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  }
+]

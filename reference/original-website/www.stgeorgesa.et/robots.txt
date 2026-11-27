@@ -1,0 +1,11 @@
+
+
+User-agent: *
+Sitemap: https://www.stgeorgesa.et/sitemap.xml
+
+
+##############
+#   custom   #
+##############
+
+

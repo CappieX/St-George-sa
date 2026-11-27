@@ -1,0 +1,835 @@
+[
+  {
+    "id": "16",
+    "slug": "milutin-serdojvice",
+    "name": {
+      "am": null,
+      "en": "Milutin Serdojvice"
+    },
+    "role": "Head Coach",
+    "category": "coaching",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Serbia",
+    "flag": {
+      "id": "base-static-img-country-flags-rs-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Serbia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/rs.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/rs.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-16-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Milutin Serdojvice"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/16/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/16/image_512",
+      "recordRef": "football.club.team.staff/16/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/milutin-serdojvice-16",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/milutin-serdojvice-16.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "17",
+    "slug": "adane-girma",
+    "name": {
+      "am": null,
+      "en": "Adane Girma"
+    },
+    "role": "Assistant Coach",
+    "category": "coaching",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-17-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Adane Girma"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/17/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/17/image_512",
+      "recordRef": "football.club.team.staff/17/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/adane-girma-17",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/adane-girma-17.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "18",
+    "slug": "samson-mulugeta",
+    "name": {
+      "am": null,
+      "en": "Samson Mulugeta"
+    },
+    "role": "Assistant Coach",
+    "category": "coaching",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-18-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Samson Mulugeta"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/18/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/18/image_512",
+      "recordRef": "football.club.team.staff/18/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/samson-mulugeta-18",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/samson-mulugeta-18.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "19",
+    "slug": "danile-w-mariam",
+    "name": {
+      "am": null,
+      "en": "Danile W/mariam"
+    },
+    "role": "Goalkeeper Coach",
+    "category": "coaching",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-19-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Danile W/mariam"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/19/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/19/image_512",
+      "recordRef": "football.club.team.staff/19/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/danile-w-mariam-19",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/danile-w-mariam-19.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "20",
+    "slug": "ephrem-gizaw",
+    "name": {
+      "am": null,
+      "en": "Ephrem Gizaw"
+    },
+    "role": "Football Performance Video Analyst",
+    "category": "coaching",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-20-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Ephrem Gizaw"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/20/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/20/image_512",
+      "recordRef": "football.club.team.staff/20/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/ephrem-gizaw-20",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/ephrem-gizaw-20.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "21",
+    "slug": "yohannes-yakob",
+    "name": {
+      "am": null,
+      "en": "Yohannes Yakob"
+    },
+    "role": "Team Leader",
+    "category": "coaching",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-21-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Yohannes Yakob"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/21/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/21/image_512",
+      "recordRef": "football.club.team.staff/21/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/yohannes-yakob-21",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/yohannes-yakob-21.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "22",
+    "slug": "yonas-eskinder",
+    "name": {
+      "am": null,
+      "en": "Yonas Eskinder"
+    },
+    "role": "Head Coach",
+    "category": "coaching",
+    "teamSlug": "youth-men-u17",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U17"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-22-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Yonas Eskinder"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/22/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/22/image_512",
+      "recordRef": "football.club.team.staff/22/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/yonas-eskinder-22",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/yonas-eskinder-22.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "23",
+    "slug": "henok-abeje",
+    "name": {
+      "am": null,
+      "en": "Henok Abeje"
+    },
+    "role": "Team Leader",
+    "category": "coaching",
+    "teamSlug": "youth-men-u17",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U17"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-23-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Henok Abeje"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/23/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/23/image_512",
+      "recordRef": "football.club.team.staff/23/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/henok-abeje-23",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/henok-abeje-23.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "24",
+    "slug": "zewedu-messefin",
+    "name": {
+      "am": null,
+      "en": "Zewedu Messefin"
+    },
+    "role": "Goalkeeper Coach",
+    "category": "coaching",
+    "teamSlug": "youth-men-u17",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U17"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-24-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Zewedu Messefin"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/24/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/24/image_512",
+      "recordRef": "football.club.team.staff/24/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/zewedu-messefin-24",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/zewedu-messefin-24.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "25",
+    "slug": "tadesse-tilahun",
+    "name": {
+      "am": null,
+      "en": "Tadesse Tilahun"
+    },
+    "role": "Head Coach",
+    "category": "coaching",
+    "teamSlug": "youth-men-u20",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U20"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-25-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tadesse Tilahun"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/25/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/25/image_512",
+      "recordRef": "football.club.team.staff/25/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/tadesse-tilahun-25",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/tadesse-tilahun-25.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "26",
+    "slug": "getenet-hailu",
+    "name": {
+      "am": null,
+      "en": "Getenet Hailu"
+    },
+    "role": "Goalkeeper Coach",
+    "category": "coaching",
+    "teamSlug": "youth-men-u20",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U20"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-26-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Getenet Hailu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/26/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/26/image_512",
+      "recordRef": "football.club.team.staff/26/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/getenet-hailu-26",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/getenet-hailu-26.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "27",
+    "slug": "andualem-nigusse",
+    "name": {
+      "am": null,
+      "en": "AnduAlem Nigusse"
+    },
+    "role": "Assistant Coach",
+    "category": "coaching",
+    "teamSlug": "youth-men-u20",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U20"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-27-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "AnduAlem Nigusse"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/27/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/27/image_512",
+      "recordRef": "football.club.team.staff/27/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/andualem-nigusse-27",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/andualem-nigusse-27.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "28",
+    "slug": "helen-seyfu",
+    "name": {
+      "am": null,
+      "en": "Helen Seyfu"
+    },
+    "role": "Assistant Coach",
+    "category": "coaching",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-28-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Helen Seyfu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/28/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/28/image_512",
+      "recordRef": "football.club.team.staff/28/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/helen-seyfu-28",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/helen-seyfu-28.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "29",
+    "slug": "hana-teklwoled",
+    "name": {
+      "am": null,
+      "en": "Hana teklwoled"
+    },
+    "role": "Head Coach",
+    "category": "coaching",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-29-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Hana teklwoled"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/29/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/29/image_512",
+      "recordRef": "football.club.team.staff/29/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/hana-teklwoled-29",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/hana-teklwoled-29.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "30",
+    "slug": "genet-aklilu",
+    "name": {
+      "am": null,
+      "en": "Genet Aklilu"
+    },
+    "role": "Goalkeeper Coach",
+    "category": "coaching",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-30-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Genet Aklilu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/30/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/30/image_512",
+      "recordRef": "football.club.team.staff/30/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/genet-aklilu-30",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/genet-aklilu-30.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "31",
+    "slug": "abedulkerim-hassan",
+    "name": {
+      "am": null,
+      "en": "Abedulkerim Hassan"
+    },
+    "role": "ASSISTANT COACH",
+    "category": "coaching",
+    "teamSlug": "youth-men-u20",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U20"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-31-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Abedulkerim Hassan"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/31/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/31/image_512",
+      "recordRef": "football.club.team.staff/31/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/abedulkerim-hassan-31",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/abedulkerim-hassan-31.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "32",
+    "slug": "samueal-taye",
+    "name": {
+      "am": null,
+      "en": "Samueal Taye"
+    },
+    "role": "ASSISTANT COACH",
+    "category": "coaching",
+    "teamSlug": "youth-men-u17",
+    "teamName": {
+      "am": null,
+      "en": "Youth Men U17"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "biography": {
+      "am": null,
+      "en": "A profile for this member of staff is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-team-staff-32-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Samueal Taye"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.team.staff/32/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.team.staff/32/image_512",
+      "recordRef": "football.club.team.staff/32/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/staff/samueal-taye-32",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/staff/samueal-taye-32.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  }
+]

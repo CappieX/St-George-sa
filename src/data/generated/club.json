@@ -1,0 +1,58 @@
+[
+  {
+    "id": "club",
+    "name": {
+      "am": null,
+      "en": "St. George Sports Club"
+    },
+    "motto": {
+      "am": null,
+      "en": "One Club. One Family."
+    },
+    "about": {
+      "am": null,
+      "en": "St. George Sports Club is a proud football institution built on heritage, unity and enduring supporter passion. One Club. One Family."
+    },
+    "founded": "1935",
+    "homeStadium": "Addis Ababa Stadium",
+    "supporters": "Across every generation",
+    "facts": [
+      {
+        "label": {
+          "am": null,
+          "en": "Founded"
+        },
+        "value": {
+          "am": null,
+          "en": "1935"
+        }
+      },
+      {
+        "label": {
+          "am": null,
+          "en": "Home"
+        },
+        "value": {
+          "am": null,
+          "en": "Addis Ababa Stadium"
+        }
+      },
+      {
+        "label": {
+          "am": null,
+          "en": "Supporters"
+        },
+        "value": {
+          "am": null,
+          "en": "Across every generation"
+        }
+      }
+    ],
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  }
+]

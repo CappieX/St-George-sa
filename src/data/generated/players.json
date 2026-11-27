@@ -1,0 +1,2324 @@
+[
+  {
+    "id": "29",
+    "slug": "biniyam-genetu",
+    "name": {
+      "am": null,
+      "en": "Biniyam Genetu"
+    },
+    "shirtNumber": 1,
+    "position": "Goalkeeper",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-29-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Biniyam Genetu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/29/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/29/image_512",
+      "recordRef": "football.club.player/29/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/biniyam-genetu-29",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/biniyam-genetu-29.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "30",
+    "slug": "kok-kuet",
+    "name": {
+      "am": null,
+      "en": "Kok Kuet"
+    },
+    "shirtNumber": 22,
+    "position": "Goalkeeper",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-30-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Kok Kuet"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/30/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/30/image_512",
+      "recordRef": "football.club.player/30/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/kok-kuet-30",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/kok-kuet-30.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "31",
+    "slug": "tison-merid",
+    "name": {
+      "am": null,
+      "en": "Tison Merid"
+    },
+    "shirtNumber": 30,
+    "position": "Goalkeeper",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-31-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tison Merid"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/31/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/31/image_512",
+      "recordRef": "football.club.player/31/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/tison-merid-31",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/tison-merid-31.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "32",
+    "slug": "aminu-nesiru",
+    "name": {
+      "am": null,
+      "en": "Aminu Nesiru"
+    },
+    "shirtNumber": 2,
+    "position": "center back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-32-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Aminu Nesiru"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/32/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/32/image_512",
+      "recordRef": "football.club.player/32/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/aminu-nesiru-32",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/aminu-nesiru-32.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "33",
+    "slug": "mesafnt-paoulos",
+    "name": {
+      "am": null,
+      "en": "Mesafnt Paoulos"
+    },
+    "shirtNumber": 4,
+    "position": "Left Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-33-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Mesafnt Paoulos"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/33/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/33/image_512",
+      "recordRef": "football.club.player/33/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/mesafnt-paoulos-33",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/mesafnt-paoulos-33.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "34",
+    "slug": "biruk-tarekegen",
+    "name": {
+      "am": null,
+      "en": "Biruk Tarekegen"
+    },
+    "shirtNumber": 5,
+    "position": "Center Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-34-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Biruk Tarekegen"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/34/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/34/image_512",
+      "recordRef": "football.club.player/34/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/biruk-tarekegen-34",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/biruk-tarekegen-34.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "35",
+    "slug": "henok-yohannes",
+    "name": {
+      "am": null,
+      "en": "Henok Yohannes"
+    },
+    "shirtNumber": 11,
+    "position": "Right Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-35-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Henok Yohannes"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/35/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/35/image_512",
+      "recordRef": "football.club.player/35/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/henok-yohannes-35",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/henok-yohannes-35.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "36",
+    "slug": "shaidu-mustofa",
+    "name": {
+      "am": null,
+      "en": "Shaidu Mustofa"
+    },
+    "shirtNumber": 13,
+    "position": "Left Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-36-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Shaidu Mustofa"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/36/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/36/image_512",
+      "recordRef": "football.club.player/36/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/shaidu-mustofa-36",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/shaidu-mustofa-36.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "37",
+    "slug": "ashenafi-getachew",
+    "name": {
+      "am": null,
+      "en": "Ashenafi Getachew"
+    },
+    "shirtNumber": 15,
+    "position": "Center back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "11/19/2002",
+    "age": 24,
+    "preferredFoot": "Right",
+    "biography": {
+      "am": "አሸናፊ ጌታቸው ከታዳጊነት ዕድሜው ጀምሮ የእግር ኳስ ህይወቱን በፈረሰኞቹ ቤት የጀመረ ሲሆን፣ በክለቡ ታማኝነትን ጥንካሬን፣ የአቋቋም ስልትን እና የተከላካይነትን ጥበብ ጠንቅቆ ተምሯል። በትጋቱ እና በሜዳ ላይ በሚያሳየው የአመራር ብቃት ምክንያት ወደ ዋናው ቡድን መዘዋወር ችሏል።",
+      "en": null
+    },
+    "biographyIsPlaceholder": false,
+    "photo": {
+      "id": "web-image-football-club-player-37-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Ashenafi Getachew"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/37/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/37/image_512",
+      "recordRef": "football.club.player/37/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/ashenafi-getachew-37",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/ashenafi-getachew-37.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "38",
+    "slug": "biniyam-bekele",
+    "name": {
+      "am": null,
+      "en": "Biniyam Bekele"
+    },
+    "shirtNumber": 17,
+    "position": "Center Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-38-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Biniyam Bekele"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/38/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/38/image_512",
+      "recordRef": "football.club.player/38/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/biniyam-bekele-38",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/biniyam-bekele-38.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "39",
+    "slug": "yared-yemne",
+    "name": {
+      "am": null,
+      "en": "Yared Yemne"
+    },
+    "shirtNumber": 21,
+    "position": "Left Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-39-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Yared Yemne"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/39/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/39/image_512",
+      "recordRef": "football.club.player/39/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/yared-yemne-39",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/yared-yemne-39.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "40",
+    "slug": "tsgaab-gizaw",
+    "name": {
+      "am": null,
+      "en": "Tsgaab Gizaw"
+    },
+    "shirtNumber": 28,
+    "position": "Right Full back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-40-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tsgaab Gizaw"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/40/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/40/image_512",
+      "recordRef": "football.club.player/40/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/tsgaab-gizaw-40",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/tsgaab-gizaw-40.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "41",
+    "slug": "abdulamid-mubarek",
+    "name": {
+      "am": null,
+      "en": "Abdulamid Mubarek"
+    },
+    "shirtNumber": 44,
+    "position": "Center Back",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-41-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Abdulamid Mubarek"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/41/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/41/image_512",
+      "recordRef": "football.club.player/41/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/abdulamid-mubarek-41",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/abdulamid-mubarek-41.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "42",
+    "slug": "fuad-abdela",
+    "name": {
+      "am": null,
+      "en": "Fuad Abdela"
+    },
+    "shirtNumber": 6,
+    "position": "Attacking Midfileder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-42-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Fuad Abdela"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/42/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/42/image_512",
+      "recordRef": "football.club.player/42/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/fuad-abdela-42",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/fuad-abdela-42.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "43",
+    "slug": "biruk-endale",
+    "name": {
+      "am": null,
+      "en": "Biruk Endale"
+    },
+    "shirtNumber": 16,
+    "position": "Defenisve Midfileder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-43-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Biruk Endale"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/43/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/43/image_512",
+      "recordRef": "football.club.player/43/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/biruk-endale-43",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/biruk-endale-43.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "44",
+    "slug": "biruk-belachew",
+    "name": {
+      "am": null,
+      "en": "Biruk Belachew"
+    },
+    "shirtNumber": 18,
+    "position": "Attacking midfielder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-44-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Biruk Belachew"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/44/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/44/image_512",
+      "recordRef": "football.club.player/44/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/biruk-belachew-44",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/biruk-belachew-44.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "45",
+    "slug": "habtamu-gulilat",
+    "name": {
+      "am": null,
+      "en": "Habtamu Gulilat"
+    },
+    "shirtNumber": 23,
+    "position": "Attacking Midfielder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-45-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Habtamu Gulilat"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/45/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/45/image_512",
+      "recordRef": "football.club.player/45/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/habtamu-gulilat-45",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/habtamu-gulilat-45.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "46",
+    "slug": "yabsira-gosaye",
+    "name": {
+      "am": null,
+      "en": "Yabsira Gosaye"
+    },
+    "shirtNumber": 41,
+    "position": "Defenisve Midfileder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-46-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Yabsira Gosaye"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/46/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/46/image_512",
+      "recordRef": "football.club.player/46/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/yabsira-gosaye-46",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/yabsira-gosaye-46.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "48",
+    "slug": "temesgen-birhanu",
+    "name": {
+      "am": null,
+      "en": "Temesgen Birhanu"
+    },
+    "shirtNumber": 7,
+    "position": "Right Winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-48-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Temesgen Birhanu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/48/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/48/image_512",
+      "recordRef": "football.club.player/48/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/temesgen-birhanu-48",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/temesgen-birhanu-48.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "49",
+    "slug": "tegenu-teshome",
+    "name": {
+      "am": null,
+      "en": "Tegenu Teshome"
+    },
+    "shirtNumber": 9,
+    "position": "Left Winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "06/20/2004",
+    "age": 22,
+    "preferredFoot": "Right",
+    "biography": {
+      "am": "ተገኑ ተሾመ ከ17 ዓመት በታች ቡድን ጀምሮ የእግር ኳስ ህይወቱን በፈረሰኞቹ ቤት የጀመረ ሲሆን፣ ጥሩ ብቃት በማሳየት እና የውድድሩ ኮኮብ ግብ አግቢ በመሆን አመቱን ከጨረሰ በኃላ በቀጣዩ አመት ወደ 20 ዓመት ቡድናችን በማደግ ክለባችንን በፊት መስመር አጥቂነት ሲያገለግል ቆይቶ ወደ ዋናው ቡድን ካደገ በኃላ የመስመር አጥቂ በመሆን እየተጫወተ ይገኛል።",
+      "en": null
+    },
+    "biographyIsPlaceholder": false,
+    "photo": {
+      "id": "web-image-football-club-player-49-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tegenu Teshome"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/49/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/49/image_512",
+      "recordRef": "football.club.player/49/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/tegenu-teshome-49",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/tegenu-teshome-49.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "50",
+    "slug": "natnael-danel",
+    "name": {
+      "am": null,
+      "en": "Natnael Danel"
+    },
+    "shirtNumber": 10,
+    "position": "center forward",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-50-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Natnael Danel"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/50/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/50/image_512",
+      "recordRef": "football.club.player/50/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/natnael-danel-50",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/natnael-danel-50.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "51",
+    "slug": "amanuel-erbo",
+    "name": {
+      "am": null,
+      "en": "Amanuel Erbo"
+    },
+    "shirtNumber": 12,
+    "position": "center Forward",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-51-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Amanuel Erbo"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/51/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/51/image_512",
+      "recordRef": "football.club.player/51/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/amanuel-erbo-51",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/amanuel-erbo-51.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "52",
+    "slug": "tsega-kedir",
+    "name": {
+      "am": null,
+      "en": "Tsega Kedir"
+    },
+    "shirtNumber": 14,
+    "position": "Right winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-52-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tsega Kedir"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/52/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/52/image_512",
+      "recordRef": "football.club.player/52/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/tsega-kedir-52",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/tsega-kedir-52.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "53",
+    "slug": "haron-ante-logen",
+    "name": {
+      "am": null,
+      "en": "Haron Ante logen"
+    },
+    "shirtNumber": 19,
+    "position": "Left winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-53-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Haron Ante logen"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/53/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/53/image_512",
+      "recordRef": "football.club.player/53/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/haron-ante-logen-53",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/haron-ante-logen-53.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "54",
+    "slug": "bilal-gemeda",
+    "name": {
+      "am": null,
+      "en": "Bilal Gemeda"
+    },
+    "shirtNumber": 31,
+    "position": "Left winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-54-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Bilal Gemeda"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/54/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/54/image_512",
+      "recordRef": "football.club.player/54/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/bilal-gemeda-54",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/bilal-gemeda-54.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "55",
+    "slug": "mekedes-kefelu",
+    "name": {
+      "am": null,
+      "en": "Mekedes Kefelu"
+    },
+    "shirtNumber": 16,
+    "position": "LEFT BACK",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-55-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Mekedes Kefelu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/55/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/55/image_512",
+      "recordRef": "football.club.player/55/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/mekedes-kefelu-55",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/mekedes-kefelu-55.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "56",
+    "slug": "apri-aboya",
+    "name": {
+      "am": null,
+      "en": "Apri Aboya"
+    },
+    "shirtNumber": 6,
+    "position": "center midfielder",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-56-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Apri Aboya"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/56/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/56/image_512",
+      "recordRef": "football.club.player/56/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/apri-aboya-56",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/apri-aboya-56.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "58",
+    "slug": "fnuel-adamu",
+    "name": {
+      "am": null,
+      "en": "Fnuel Adamu"
+    },
+    "shirtNumber": 24,
+    "position": "Central Midfileder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "02/23/2006",
+    "age": 20,
+    "preferredFoot": "Right",
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-58-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Fnuel Adamu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/58/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/58/image_512",
+      "recordRef": "football.club.player/58/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/fnuel-adamu-58",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/fnuel-adamu-58.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "59",
+    "slug": "tewoderos-assefa",
+    "name": {
+      "am": null,
+      "en": "Tewoderos Assefa"
+    },
+    "shirtNumber": 3,
+    "position": "Rightback",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": "04/17/2006",
+    "age": 20,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-59-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tewoderos Assefa"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/59/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/59/image_512",
+      "recordRef": "football.club.player/59/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/tewoderos-assefa-59",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/tewoderos-assefa-59.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "60",
+    "slug": "kiber-akelilu",
+    "name": {
+      "am": null,
+      "en": "Kiber Akelilu"
+    },
+    "shirtNumber": 20,
+    "position": "Center forward",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "04/11/2006",
+    "age": 20,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-60-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Kiber Akelilu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/60/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/60/image_512",
+      "recordRef": "football.club.player/60/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/kiber-akelilu-60",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/kiber-akelilu-60.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "61",
+    "slug": "amir-misebah",
+    "name": {
+      "am": null,
+      "en": "Amir misebah"
+    },
+    "shirtNumber": 40,
+    "position": "Attacking Midfileder",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "10/25/2010",
+    "age": 16,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-61-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Amir misebah"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/61/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/61/image_512",
+      "recordRef": "football.club.player/61/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/amir-misebah-61",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/amir-misebah-61.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "62",
+    "slug": "enyew-seleshi",
+    "name": {
+      "am": null,
+      "en": "Enyew Seleshi"
+    },
+    "shirtNumber": 47,
+    "position": "Left winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "08/21/2010",
+    "age": 16,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-62-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Enyew Seleshi"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/62/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/62/image_512",
+      "recordRef": "football.club.player/62/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/enyew-seleshi-62",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/enyew-seleshi-62.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "63",
+    "slug": "biruk-alemayehu",
+    "name": {
+      "am": null,
+      "en": "Biruk Alemayehu"
+    },
+    "shirtNumber": 25,
+    "position": "Right winger",
+    "teamSlug": "men",
+    "teamName": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": "08/30/2009",
+    "age": 17,
+    "preferredFoot": "Right",
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-63-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Biruk Alemayehu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/63/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/63/image_512",
+      "recordRef": "football.club.player/63/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/biruk-alemayehu-63",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/biruk-alemayehu-63.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "64",
+    "slug": "nesanet-addisu",
+    "name": {
+      "am": null,
+      "en": "Nesanet Addisu"
+    },
+    "shirtNumber": 14,
+    "position": "center Back",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-64-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Nesanet Addisu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/64/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/64/image_512",
+      "recordRef": "football.club.player/64/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/nesanet-addisu-64",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/nesanet-addisu-64.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "65",
+    "slug": "mahelet-sirak",
+    "name": {
+      "am": null,
+      "en": "Mahelet Sirak"
+    },
+    "shirtNumber": 30,
+    "position": "Goalkeeper",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-65-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Mahelet Sirak"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/65/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/65/image_512",
+      "recordRef": "football.club.player/65/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/mahelet-sirak-65",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/mahelet-sirak-65.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "66",
+    "slug": "samerawit-begashaw",
+    "name": {
+      "am": null,
+      "en": "Samerawit Begashaw"
+    },
+    "shirtNumber": 12,
+    "position": "Central Midfielder",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-66-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Samerawit Begashaw"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/66/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/66/image_512",
+      "recordRef": "football.club.player/66/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/samerawit-begashaw-66",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/samerawit-begashaw-66.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "67",
+    "slug": "kedeset-ayenalem",
+    "name": {
+      "am": null,
+      "en": "Kedeset Ayenalem"
+    },
+    "shirtNumber": 2,
+    "position": "Center Back",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-67-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Kedeset Ayenalem"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/67/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/67/image_512",
+      "recordRef": "football.club.player/67/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/kedeset-ayenalem-67",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/kedeset-ayenalem-67.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "68",
+    "slug": "lelite-tsgabirhan",
+    "name": {
+      "am": null,
+      "en": "Lelite Tsgabirhan"
+    },
+    "shirtNumber": 29,
+    "position": "Right Back",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-68-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Lelite Tsgabirhan"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/68/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/68/image_512",
+      "recordRef": "football.club.player/68/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/lelite-tsgabirhan-68",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/lelite-tsgabirhan-68.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "69",
+    "slug": "temer-mohamed",
+    "name": {
+      "am": null,
+      "en": "Temer Mohamed"
+    },
+    "shirtNumber": 18,
+    "position": "Left Back",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-69-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Temer Mohamed"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/69/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/69/image_512",
+      "recordRef": "football.club.player/69/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/temer-mohamed-69",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/temer-mohamed-69.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "70",
+    "slug": "bement-mulugita",
+    "name": {
+      "am": null,
+      "en": "Bement Mulugita"
+    },
+    "shirtNumber": 7,
+    "position": "Right Wing",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-70-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Bement Mulugita"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/70/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/70/image_512",
+      "recordRef": "football.club.player/70/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/bement-mulugita-70",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/bement-mulugita-70.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "71",
+    "slug": "hiwot-zeneb",
+    "name": {
+      "am": null,
+      "en": "Hiwot Zeneb"
+    },
+    "shirtNumber": 5,
+    "position": "Center Back",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-71-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Hiwot Zeneb"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/71/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/71/image_512",
+      "recordRef": "football.club.player/71/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/hiwot-zeneb-71",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/hiwot-zeneb-71.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "72",
+    "slug": "betelehem-tesefaye",
+    "name": {
+      "am": null,
+      "en": "Betelehem Tesefaye"
+    },
+    "shirtNumber": 15,
+    "position": "Central Midfielder",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-72-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Betelehem Tesefaye"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/72/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/72/image_512",
+      "recordRef": "football.club.player/72/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/betelehem-tesefaye-72",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/betelehem-tesefaye-72.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "73",
+    "slug": "tsganesh-pawlos",
+    "name": {
+      "am": null,
+      "en": "Tsganesh Pawlos"
+    },
+    "shirtNumber": 9,
+    "position": "center Forward",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-73-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Tsganesh Pawlos"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/73/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/73/image_512",
+      "recordRef": "football.club.player/73/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/tsganesh-pawlos-73",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/tsganesh-pawlos-73.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "74",
+    "slug": "yabesera-hailu",
+    "name": {
+      "am": null,
+      "en": "Yabesera Hailu"
+    },
+    "shirtNumber": 24,
+    "position": "Rigth wing",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-74-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Yabesera Hailu"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/74/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/74/image_512",
+      "recordRef": "football.club.player/74/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/yabesera-hailu-74",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/yabesera-hailu-74.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "75",
+    "slug": "helen-mulugita",
+    "name": {
+      "am": null,
+      "en": "Helen Mulugita"
+    },
+    "shirtNumber": 28,
+    "position": "Goalkeeper",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": null,
+    "flag": null,
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-75-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Helen Mulugita"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/75/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/75/image_512",
+      "recordRef": "football.club.player/75/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/helen-mulugita-75",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/helen-mulugita-75.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "76",
+    "slug": "redit-moges",
+    "name": {
+      "am": null,
+      "en": "Redit Moges"
+    },
+    "shirtNumber": 22,
+    "position": "Goalkeeper",
+    "teamSlug": "women",
+    "teamName": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "nationality": "Ethiopia",
+    "flag": {
+      "id": "base-static-img-country-flags-et-png",
+      "kind": "flag",
+      "alt": {
+        "am": null,
+        "en": "Ethiopia"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/base/static/img/country_flags/et.png",
+      "recordRef": null
+    },
+    "dateOfBirth": null,
+    "age": null,
+    "preferredFoot": null,
+    "biography": {
+      "am": null,
+      "en": "A profile for this player is on its way."
+    },
+    "biographyIsPlaceholder": true,
+    "photo": {
+      "id": "web-image-football-club-player-76-image-512",
+      "kind": "image",
+      "alt": {
+        "am": null,
+        "en": "Redit Moges"
+      },
+      "sourceUrl": "https://www.stgeorgesa.et/web/image/football.club.player/76/image_512",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/web/image/football.club.player/76/image_512",
+      "recordRef": "football.club.player/76/image_512"
+    },
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/players/redit-moges-76",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/players/redit-moges-76.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  }
+]

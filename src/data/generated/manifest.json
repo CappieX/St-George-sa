@@ -1,0 +1,58 @@
+{
+  "generatedAt": "2026-11-27T12:09:39.551Z",
+  "source": "reference/original-website/www.stgeorgesa.et",
+  "origin": "https://www.stgeorgesa.et",
+  "counts": {
+    "htmlFiles": 196,
+    "canonicalPages": 125,
+    "newsArticles": 26,
+    "newsWithRichText": 25,
+    "players": 46,
+    "playersWithPlaceholderBio": 44,
+    "staff": 17,
+    "staffWithPlaceholderBio": 17,
+    "matches": 17,
+    "teams": 5,
+    "standingsRows": 18,
+    "mediaAssets": 93,
+    "images": 2538,
+    "videos": 0
+  },
+  "languageDistribution": {
+    "htmlLangAttribute": "en-US",
+    "filesWithEthiopicCharacters": 108,
+    "filesWithoutEthiopicCharacters": 88
+  },
+  "unresolved": [
+    {
+      "area": "achievements",
+      "detail": "No trophy or honour data present in the archive.",
+      "status": "missing"
+    },
+    {
+      "area": "history",
+      "detail": "No dated milestone chronology present in the archive.",
+      "status": "missing"
+    },
+    {
+      "area": "management",
+      "detail": "No board/executive leadership data present in the archive.",
+      "status": "missing"
+    },
+    {
+      "area": "translations",
+      "detail": "Amharic content has no English counterpart and vice versa.",
+      "status": "unverified"
+    },
+    {
+      "area": "biographies",
+      "detail": "Player and staff biographies are generic placeholders.",
+      "status": "unverified"
+    },
+    {
+      "area": "live-data",
+      "detail": "Fixtures, results and standings are point-in-time snapshots.",
+      "status": "outdated"
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+[
+  {
+    "id": "men",
+    "slug": "men",
+    "name": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "heading": {
+      "am": null,
+      "en": "Senior Men's Team"
+    },
+    "gender": "men",
+    "ageGroup": null,
+    "squadPlayerIds": [
+      "29",
+      "30",
+      "31",
+      "32",
+      "59",
+      "33",
+      "34",
+      "35",
+      "36",
+      "37",
+      "38",
+      "39",
+      "40",
+      "41",
+      "42",
+      "43",
+      "44",
+      "45",
+      "58",
+      "61",
+      "46",
+      "48",
+      "49",
+      "50",
+      "51",
+      "52",
+      "53",
+      "60",
+      "63",
+      "54",
+      "62"
+    ],
+    "squadStaffIds": [
+      "16",
+      "17",
+      "18",
+      "19",
+      "20",
+      "21"
+    ],
+    "isEmpty": false,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/teams/men",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/teams/men.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "women",
+    "slug": "women",
+    "name": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "heading": {
+      "am": null,
+      "en": "Senior Women's Team"
+    },
+    "gender": "women",
+    "ageGroup": null,
+    "squadPlayerIds": [
+      "76",
+      "75",
+      "65",
+      "71",
+      "55",
+      "69",
+      "68",
+      "67",
+      "56",
+      "66",
+      "64",
+      "72",
+      "70",
+      "73",
+      "74"
+    ],
+    "squadStaffIds": [
+      "29",
+      "28",
+      "30"
+    ],
+    "isEmpty": false,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/teams/women",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/teams/women.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "youth",
+    "slug": "youth",
+    "name": {
+      "am": null,
+      "en": "Youth"
+    },
+    "heading": {
+      "am": null,
+      "en": "Youth"
+    },
+    "gender": "men",
+    "ageGroup": null,
+    "squadPlayerIds": [],
+    "squadStaffIds": [],
+    "isEmpty": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/teams/youth",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/teams/youth.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "youth-men-u17",
+    "slug": "youth-men-u17",
+    "name": {
+      "am": null,
+      "en": "Youth Men U17"
+    },
+    "heading": {
+      "am": null,
+      "en": "Youth Men U17"
+    },
+    "gender": "men",
+    "ageGroup": "U17",
+    "squadPlayerIds": [],
+    "squadStaffIds": [
+      "22",
+      "32",
+      "24",
+      "23"
+    ],
+    "isEmpty": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/teams/youth-men-u17",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/teams/youth-men-u17.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  },
+  {
+    "id": "youth-men-u20",
+    "slug": "youth-men-u20",
+    "name": {
+      "am": null,
+      "en": "Youth Men U20"
+    },
+    "heading": {
+      "am": null,
+      "en": "Youth Men U20"
+    },
+    "gender": "men",
+    "ageGroup": "U20",
+    "squadPlayerIds": [],
+    "squadStaffIds": [
+      "25",
+      "31",
+      "27",
+      "26"
+    ],
+    "isEmpty": true,
+    "source": {
+      "canonicalUrl": "https://www.stgeorgesa.et/club/teams/youth-men-u20",
+      "archivePath": "reference/original-website/www.stgeorgesa.et/club/teams/youth-men-u20.html",
+      "documentLanguage": "en-US"
+    },
+    "verification": "source-captured"
+  }
+]
