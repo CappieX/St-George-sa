@@ -28,14 +28,16 @@ export default async function LocaleLayout({
   const locale = toLocale(segment);
 
   return (
-    <>
+    <div className="sg-locale contents" lang={locale}>
       <div id="top" />
       <ClubNavigation locale={locale} />
-      <main className="flex flex-1 flex-col">{children}</main>
+      <main lang={locale} className="flex flex-1 flex-col">
+        {children}
+      </main>
       <ClubFooter locale={locale} />
       <MobileFanNavigation locale={locale} />
       <PwaManager locale={locale} />
       <SanjawWidget locale={locale} />
-    </>
+    </div>
   );
 }

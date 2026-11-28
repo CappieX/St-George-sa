@@ -13,10 +13,19 @@ export function resolveLocalized(
   text: LocalizedText | null | undefined,
   locale: Locale,
 ): string | null {
+  return resolveLocalizedWithLocale(text, locale)?.value ?? null;
+}
+
+export function resolveLocalizedWithLocale(
+  text: LocalizedText | null | undefined,
+  locale: Locale,
+): { value: string; locale: Locale } | null {
   if (!text) return null;
   for (const candidate of localeFallback[locale]) {
     const value = text[candidate];
-    if (value && value.trim().length > 0) return value;
+    if (value && value.trim().length > 0) {
+      return { value, locale: candidate };
+    }
   }
   return null;
 }

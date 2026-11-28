@@ -1,24 +1,37 @@
 import type { Metadata, Viewport } from "next";
-import { Manrope, Noto_Sans_Ethiopic } from "next/font/google";
+import {
+  Bebas_Neue,
+  Inter,
+  Noto_Sans_Ethiopic,
+} from "next/font/google";
 import "./globals.css";
 import { BackgroundLayer } from "@/components/ui";
 import { defaultLocale, localeMeta } from "@/i18n/config";
 import { siteUrl } from "@/lib/site";
 
 /**
- * Type pairing for the Saint George FC design system:
- *  - Manrope carries Latin text and numeric/statistical data.
- *  - Noto Sans Ethiopic carries Amharic, the club's primary language.
+ * The font variables are self-hosted by next/font. Latin display and body
+ * families remain separate from the Ethiopic families so route language can
+ * select the right pairing without a client-side font swap.
  */
-const manrope = Manrope({
-  variable: "--font-manrope",
+const bebasNeue = Bebas_Neue({
+  weight: "400",
+  variable: "--font-bebas-neue",
+  subsets: ["latin"],
+  display: "swap",
+});
+
+const inter = Inter({
+  weight: ["400", "500", "600", "700", "800"],
+  variable: "--font-inter",
   subsets: ["latin"],
   display: "swap",
 });
 
 const notoEthiopic = Noto_Sans_Ethiopic({
+  weight: ["400", "500", "600", "700", "800", "900"],
   variable: "--font-noto-ethiopic",
-  subsets: ["ethiopic"],
+  subsets: ["ethiopic", "latin"],
   display: "swap",
 });
 
@@ -56,7 +69,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     <html
       lang={meta.htmlLang}
       dir={meta.dir}
-      className={`${manrope.variable} ${notoEthiopic.variable} h-full antialiased`}
+      className={`${bebasNeue.variable} ${inter.variable} ${notoEthiopic.variable} h-full antialiased`}
     >
       {/* `body` carries no background: the page canvas is painted by `html`
           (globals.css) so the fixed BackgroundLayer at z-index -10 stays visible. */}

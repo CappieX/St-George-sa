@@ -22,7 +22,11 @@ export function Container({
   const Tag = as ?? "div";
   return (
     <Tag
-      className={cn("mx-auto w-full px-5 sm:px-8", sizes[size], className)}
+      className={cn(
+        "mx-auto w-full px-[var(--spacing-gutter)]",
+        sizes[size],
+        className,
+      )}
       {...props}
     />
   );

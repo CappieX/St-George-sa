@@ -118,6 +118,11 @@ export function ClubNavigation({
   const alternateHref = alternateLocaleHref(pathname, locale);
   const membershipHref = localePath(locale, routePaths.membership);
 
+  useEffect(() => {
+    document.documentElement.lang = localeMeta[locale].htmlLang;
+    document.documentElement.dir = localeMeta[locale].dir;
+  }, [locale]);
+
   return (
     <header
       className={cn(
@@ -143,7 +148,9 @@ export function ClubNavigation({
               priority
             />
             <span className="sg-header-brand__wordmark">
-              <span className="sg-header-brand__name">SAINT GEORGE FC</span>
+              <span className="sg-header-brand__name" lang="en">
+                SAINT GEORGE FC
+              </span>
               <RotatingSlogan />
             </span>
           </Link>

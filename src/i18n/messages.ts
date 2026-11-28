@@ -190,6 +190,8 @@ const am = {
     founded: "የተመሠረተ",
     home: "አዲስ አበባ ስታዲየም",
     supporters: "ደጋፊዎች",
+    established: "የተመሠረተ",
+    generationsOfLoyalty: "ደጋፊዎች",
   },
   identity: {
     eyebrow: "የክለብ ማንነት",
@@ -545,6 +547,8 @@ const en: Dictionary = {
     founded: "Founded",
     home: "Home ground",
     supporters: "Supporters",
+    established: "Established",
+    generationsOfLoyalty: "Generations of loyalty",
   },
   identity: {
     eyebrow: "Club identity",
