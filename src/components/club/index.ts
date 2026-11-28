@@ -1,4 +1,5 @@
 export { ClubNavigation } from "./club-navigation";
+export { RotatingSlogan } from "./rotating-slogan";
 export { MobileFanNavigation } from "./mobile-fan-navigation";
 export { PageIntro } from "./page-intro";
 export { LegacyHero } from "./legacy-hero";

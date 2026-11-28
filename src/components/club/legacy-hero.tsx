@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronDown, MoveRight } from "lucide-react";
+import { MoveRight } from "lucide-react";
 import { Container, Stat, buttonClass } from "@/components/ui";
 import { club } from "@/data/club";
 import { defaultLocale, type Locale } from "@/i18n/config";
@@ -45,42 +45,41 @@ export function LegacyHero({
 
   return (
     <section
+      id="home-hero"
       className={cn(
-        "relative isolate min-h-[calc(100svh-4.25rem)] overflow-hidden bg-charcoal-900 text-ivory-100 lg:min-h-[calc(100svh-5.25rem)]",
+        "relative isolate min-h-[calc(100svh-5rem)] overflow-hidden bg-charcoal-900 text-ivory-100",
         className,
       )}
     >
-      <Image
-        src="/brand/hero-stadium-lion.png"
-        alt=""
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-[62%_center]"
-      />
+      <div aria-hidden className="sg-home-hero__art pointer-events-none absolute inset-0">
+        <Image
+          src="/brand/hero-stadium-lion.png"
+          alt=""
+          fill
+          priority
+          sizes="100vw"
+          className="object-cover object-[62%_center]"
+        />
+      </div>
       <div
         aria-hidden
-        className="pointer-events-none absolute inset-0 bg-[linear-gradient(90deg,rgba(23,23,26,0.98)_0%,rgba(23,23,26,0.88)_38%,rgba(23,23,26,0.28)_68%,rgba(23,23,26,0.12)_100%),linear-gradient(0deg,rgba(23,23,26,0.92)_0%,transparent_38%,rgba(23,23,26,0.18)_100%)]"
+        className="pointer-events-none absolute inset-0 bg-[linear-gradient(180deg,rgba(11,11,12,0.28)_0%,rgba(11,11,12,0.06)_36%,rgba(11,11,12,0.34)_65%,rgba(11,11,12,0.92)_100%),linear-gradient(90deg,rgba(11,11,12,0.3)_0%,transparent_58%,rgba(11,11,12,0.35)_100%)]"
       />
 
       <Container
         size="wide"
-        className="relative grid min-h-[calc(100svh-4.25rem)] items-center py-20 sm:py-24 lg:min-h-[calc(100svh-5.25rem)] lg:py-28"
+        className="sg-home-hero__content relative flex min-h-[calc(100svh-5rem)] flex-col justify-start pb-0 pt-[17rem] sm:justify-end sm:pb-28 sm:pt-[22rem] lg:pb-10 lg:pt-32"
       >
-        <div className="relative z-10 max-w-3xl">
+        <div className="relative z-10 max-w-3xl pb-4 sm:pb-16 lg:pb-40">
           <span className="flex items-center gap-3 text-micro font-semibold uppercase tracking-[0.22em] text-club-400">
             <span aria-hidden className="club-rule h-px w-10" />
             {dict.hero.kicker}
           </span>
 
-          <h1 className="mt-6 max-w-[12ch] font-display text-hero font-extrabold leading-[1.02] tracking-[-0.03em] text-ivory-50">
-            {dict.brand.name}
-          </h1>
-
           {motto ? (
-            <p className="mt-5 font-display text-lead font-semibold text-club-300">
+            <h1 className="mt-5 max-w-[28ch] font-display text-display-sm font-bold leading-tight tracking-[-0.03em] text-ivory-50">
               {motto}
-            </p>
+            </h1>
           ) : null}
 
           {about ? (
@@ -89,7 +88,7 @@ export function LegacyHero({
             </p>
           ) : null}
 
-          <div className="mt-10 flex flex-wrap items-center gap-3">
+          <div className="mt-6 flex flex-wrap items-center gap-3 sm:mt-10">
             <Link
               href={localePath(locale, routePaths.news)}
               className={buttonClass("primary", "lg")}
@@ -110,9 +109,9 @@ export function LegacyHero({
           </div>
         </div>
 
-        <div className="relative z-10 mt-16 flex flex-col justify-end sm:mt-20 lg:absolute lg:inset-x-0 lg:bottom-8 lg:flex-row lg:items-end lg:justify-between lg:border-t lg:border-ivory-100/12 lg:pt-8">
+        <div className="sg-home-hero__facts relative z-10 mt-10 flex flex-col justify-end sm:mt-12 lg:absolute lg:inset-x-0 lg:bottom-8 lg:mt-0 lg:flex-row lg:items-end lg:justify-between">
           {facts.length > 0 ? (
-            <dl className="grid grid-cols-1 gap-7 sm:grid-cols-3 lg:max-w-3xl lg:flex-1">
+            <dl className="sg-home-hero__stats grid grid-cols-1 gap-7 sm:grid-cols-3 lg:max-w-3xl lg:flex-1">
               {facts.map((fact) => (
                 <div key={fact.label}>
                   <Stat tone="dark" value={fact.value} label={fact.label} />
@@ -120,21 +119,21 @@ export function LegacyHero({
               ))}
             </dl>
           ) : null}
-
-          {scrollTargetId ? (
-            <a
-              href={`#${scrollTargetId}`}
-              className="group mt-8 inline-flex w-fit items-center gap-2 text-caption font-semibold uppercase tracking-[0.16em] text-charcoal-100/70 transition-colors duration-300 ease-sg-out hover:text-club-400 lg:mt-0 lg:ml-8"
-            >
-              {dict.hero.scrollHint}
-              <ChevronDown
-                aria-hidden
-                className="h-4 w-4 animate-pulse-soft transition-transform duration-300 ease-sg-out group-hover:translate-y-0.5"
-              />
-            </a>
-          ) : null}
         </div>
       </Container>
+
+      {scrollTargetId ? (
+        <a
+          href={`#${scrollTargetId}`}
+          aria-label={dict.hero.scrollHint}
+          className="sg-hero-scroll-indicator"
+        >
+          <span>{dict.hero.scrollHint}</span>
+          <span aria-hidden className="sg-hero-scroll-indicator__track">
+            <span className="sg-hero-scroll-indicator__beacon" />
+          </span>
+        </a>
+      ) : null}
     </section>
   );
 }

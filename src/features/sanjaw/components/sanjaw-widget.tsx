@@ -790,7 +790,7 @@ export function SanjawWidget({ locale }: { locale: Locale }) {
           aria-expanded={false}
           aria-haspopup="dialog"
           aria-label={labels.open}
-          className="pointer-events-auto fixed right-4 bottom-[var(--bottom-chrome-launcher)] z-50 flex items-end gap-2 rounded-2xl border border-white/10 bg-[#101010] px-3 py-2 text-ivory-50 shadow-brand lg:right-6 lg:bottom-6"
+          className="sg-sanjaw-launcher pointer-events-auto fixed right-4 bottom-[var(--bottom-chrome-launcher)] z-50 flex items-end gap-2 rounded-2xl border border-white/10 bg-[#101010] px-3 py-2 text-ivory-50 shadow-brand lg:right-6 lg:bottom-6"
         >
           <GoalMark motion={motionState.motion} />
           <span className="pb-1 font-display text-body font-semibold text-club-300">{labels.name}</span>
