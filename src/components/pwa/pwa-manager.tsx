@@ -169,7 +169,7 @@ export function PwaManager({ locale }: PwaManagerProps) {
   return (
     <aside
       aria-live="polite"
-      className="fixed right-4 bottom-[var(--bottom-chrome-prompt)] z-40 flex max-w-[min(22rem,calc(100vw-2rem))] flex-col gap-2 lg:right-6 lg:bottom-[6.75rem]"
+      className="sg-pwa-manager fixed right-4 bottom-[var(--bottom-chrome-prompt)] z-40 flex max-w-[min(22rem,calc(100vw-2rem))] flex-col gap-2 lg:right-6 lg:bottom-[6.75rem]"
     >
       {waitingWorker && (
         <div className="flex items-center gap-3 rounded-xl border border-border bg-surface p-3 text-foreground shadow-raised">

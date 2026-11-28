@@ -4,6 +4,7 @@ import { cn } from "@/lib/cn";
 type ClubCrestProps = {
   className?: string;
   title?: string;
+  priority?: boolean;
   /** Renders the mark as a decorative watermark, hidden from assistive tech. */
   decorative?: boolean;
 };
@@ -17,6 +18,7 @@ type ClubCrestProps = {
 export function ClubCrest({
   className,
   title = "Saint George Sports Club",
+  priority = false,
   decorative = false,
 }: ClubCrestProps) {
   return (
@@ -26,7 +28,7 @@ export function ClubCrest({
       height={490}
       alt={decorative ? "" : title}
       aria-hidden={decorative || undefined}
-      priority={false}
+      priority={priority}
       className={cn("shrink-0 object-contain", className)}
     />
   );

@@ -31,7 +31,7 @@ export function MobileFanNavigation({
     <nav
       aria-label={dict.nav.fans}
       className={cn(
-        "fixed inset-x-0 bottom-0 z-40 border-t border-charcoal-700/70 bg-charcoal-900/95 pb-[env(safe-area-inset-bottom)] text-ivory-100 backdrop-blur lg:hidden",
+        "sg-mobile-fan-navigation fixed inset-x-0 bottom-0 z-40 border-t border-charcoal-700/70 bg-charcoal-900/95 pb-[env(safe-area-inset-bottom)] text-ivory-100 backdrop-blur lg:hidden",
         className,
       )}
     >

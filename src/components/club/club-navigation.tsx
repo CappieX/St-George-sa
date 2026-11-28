@@ -10,6 +10,7 @@ import { getDictionary } from "@/i18n/messages";
 import { cn } from "@/lib/cn";
 import { localePath, routePaths } from "@/lib/routes";
 import { panelNav, primaryNav } from "./nav-items";
+import { RotatingSlogan } from "./rotating-slogan";
 
 /** True when `href` is the current route (or an ancestor of it). */
 function isActivePath(pathname: string, href: string, isHome: boolean): boolean {
@@ -45,6 +46,9 @@ export function ClubNavigation({
 }: ClubNavigationProps) {
   const dict = getDictionary(locale);
   const pathname = usePathname() ?? `/${locale}`;
+  const homeHref = localePath(locale, routePaths.home);
+  const [isCompact, setIsCompact] = useState(pathname !== homeHref);
+  const [isHeroActive, setIsHeroActive] = useState(pathname === homeHref);
   const [open, setOpen] = useState(false);
   const toggleRef = useRef<HTMLButtonElement>(null);
   const wasOpen = useRef(false);
@@ -55,8 +59,36 @@ export function ClubNavigation({
   // Adjusting during render is React's recommended alternative to an effect.
   if (pathname !== lastPath) {
     setLastPath(pathname);
+    setIsHeroActive(pathname === homeHref);
     if (open) setOpen(false);
   }
+
+  useEffect(() => {
+    const hero = document.getElementById("home-hero");
+    if (!hero) return;
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry) setIsHeroActive(entry.isIntersecting);
+      },
+      { rootMargin: "0px" },
+    );
+    observer.observe(hero);
+
+    return () => observer.disconnect();
+  }, [pathname]);
+
+  useEffect(() => {
+    const updateCompactState = () => {
+      const compact = pathname !== homeHref || window.scrollY > 72;
+      setIsCompact((current) => (current === compact ? current : compact));
+    };
+
+    updateCompactState();
+    window.addEventListener("scroll", updateCompactState, { passive: true });
+
+    return () => window.removeEventListener("scroll", updateCompactState);
+  }, [homeHref, pathname]);
 
   // While open: Escape closes it, the page behind cannot scroll, and focus
   // returns to the toggle button once it is dismissed.
@@ -84,36 +116,48 @@ export function ClubNavigation({
 
   const otherLocale: Locale = locale === "am" ? "en" : "am";
   const alternateHref = alternateLocaleHref(pathname, locale);
-  const homeHref = localePath(locale, routePaths.home);
   const membershipHref = localePath(locale, routePaths.membership);
 
+  useEffect(() => {
+    document.documentElement.lang = localeMeta[locale].htmlLang;
+    document.documentElement.dir = localeMeta[locale].dir;
+  }, [locale]);
+
   return (
-    <header className={cn("sticky top-0 z-50", className)}>
-      <span aria-hidden className="club-rule block h-1 w-full" />
-      <div className="border-b border-charcoal-700/70 bg-charcoal-900/95 text-ivory-100 backdrop-blur">
+    <header
+      className={cn(
+        "sg-site-header",
+        isCompact && "is-compact",
+        isHeroActive && "is-hero-active",
+        className,
+      )}
+    >
+      <div className="sg-site-header__surface">
         <Container
           size="wide"
-          className="flex h-16 items-center justify-between gap-4 lg:h-20"
+          className="sg-site-header__inner"
         >
           <Link
             href={homeHref}
-            className="flex items-center gap-3 rounded-md"
+            className="sg-header-brand"
             aria-label={dict.brand.fullName}
           >
-            <ClubCrest className="h-9 w-auto lg:h-11" title={dict.brand.fullName} />
-            <span className="flex flex-col leading-none">
-              <span className="font-display text-title-sm font-bold tracking-[-0.01em] text-ivory-50">
-                {dict.brand.name}
+            <ClubCrest
+              className="sg-header-brand__crest"
+              title={dict.brand.fullName}
+              priority
+            />
+            <span className="sg-header-brand__wordmark">
+              <span className="sg-header-brand__name" lang="en">
+                SAINT GEORGE FC
               </span>
-              <span className="mt-1 text-micro uppercase tracking-[0.22em] text-club-400">
-                {dict.brand.est}
-              </span>
+              <RotatingSlogan />
             </span>
           </Link>
 
           <nav
             aria-label={dict.nav.menu}
-            className="hidden items-center gap-0.5 xl:flex"
+            className="sg-header-nav hidden items-center gap-0.5 xl:flex"
           >
             {primaryNav.map((item) => {
               const href = localePath(locale, routePaths[item.route]);
@@ -142,11 +186,11 @@ export function ClubNavigation({
             })}
           </nav>
 
-          <div className="flex items-center gap-2">
+          <div className="sg-header-controls ml-auto flex items-center gap-2">
             <Link
               href={localePath(locale, routePaths.search)}
               aria-label={dict.search.open}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-pill border border-charcoal-700 text-ivory-100/85 transition-colors duration-300 ease-sg-out hover:border-club-400 hover:text-club-400"
+              className="sg-header-search inline-flex h-10 w-10 items-center justify-center rounded-pill border border-charcoal-700 text-ivory-100/85 transition-colors duration-300 ease-sg-out hover:border-club-400 hover:text-club-400"
             >
               <Search aria-hidden className="h-4 w-4" />
             </Link>
@@ -164,10 +208,9 @@ export function ClubNavigation({
 
             <Link
               href={membershipHref}
-              className={buttonClass(
-                "secondary",
-                "sm",
-                "hidden lg:inline-flex",
+              className={cn(
+                "sg-header-membership",
+                buttonClass("secondary", "sm", "hidden lg:inline-flex xl:hidden"),
               )}
             >
               {dict.nav.membership}
@@ -180,7 +223,7 @@ export function ClubNavigation({
               aria-expanded={open}
               aria-controls="club-navigation-panel"
               aria-label={open ? dict.nav.closeMenu : dict.nav.openMenu}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-pill border border-charcoal-700 text-ivory-100 transition-colors duration-300 ease-sg-out hover:border-club-400 hover:text-club-400 xl:hidden"
+              className="sg-header-menu-toggle inline-flex h-10 w-10 items-center justify-center rounded-pill border border-charcoal-700 text-ivory-100 transition-colors duration-300 ease-sg-out hover:border-club-400 hover:text-club-400 xl:hidden"
             >
               {open ? (
                 <X aria-hidden className="h-5 w-5" />
