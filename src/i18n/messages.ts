@@ -338,8 +338,9 @@ const am = {
   footer: {
     tagline: "የቅዱስ ጊዮርጊስ ስፖርት ክለብ ይፋዊ ድረ-ገጽ።",
     exploreTitle: "ያስሱ",
-    clubTitle: "ክለብ",
-    connectTitle: "ይገናኙ",
+    clubTitle: "ክለቡ",
+    connectTitle: "ከክለቡ ጋር ይገናኙ",
+    contactCta: "ክለቡን ያግኙ",
     contactPending: "የአግኙን መረጃ በክለቡ ማረጋገጫ ይሞላል።",
     socialPending: "ይፋዊ የማህበራዊ ሚዲያ ገጾች በማረጋገጥ ላይ።",
     sourceNote: "ይህ ጣቢያ ከተቀዳ የመዝገብ ቤት ቅጂ የተገነባ ነው፤ ሕያው ውጤት አይደለም።",
@@ -697,8 +698,9 @@ const en: Dictionary = {
   footer: {
     tagline: "The official website of Saint George Sports Club.",
     exploreTitle: "Explore",
-    clubTitle: "Club",
-    connectTitle: "Connect",
+    clubTitle: "The Club",
+    connectTitle: "Connect with the Club",
+    contactCta: "Contact the Club",
     contactPending: "Contact details will be completed with the club's confirmation.",
     socialPending: "Official social channels are awaiting confirmation.",
     sourceNote:
