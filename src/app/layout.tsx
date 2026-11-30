@@ -6,6 +6,7 @@ import {
 } from "next/font/google";
 import "./globals.css";
 import { BackgroundLayer } from "@/components/ui";
+import { ScrollProgressBar } from "@/components/ui/ScrollProgressBar";
 import { defaultLocale, localeMeta } from "@/i18n/config";
 import { siteUrl } from "@/lib/site";
 
@@ -74,6 +75,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       {/* `body` carries no background: the page canvas is painted by `html`
           (globals.css) so the fixed BackgroundLayer at z-index -10 stays visible. */}
       <body className="flex min-h-full flex-col text-foreground">
+        <ScrollProgressBar />
         <BackgroundLayer />
         {children}
       </body>

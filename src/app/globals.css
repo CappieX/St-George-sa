@@ -1804,3 +1804,36 @@
     transition: none;
   }
 }
+
+.sg-scroll-progress {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 9999;
+  height: 3px;
+  overflow: hidden;
+  pointer-events: none;
+  background-color: rgb(19 19 20 / 35%);
+}
+
+.sg-scroll-progress__fill {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transform: scaleX(0);
+  transform-origin: left center;
+  background: linear-gradient(
+    90deg,
+    var(--color-heritage-500) 0%,
+    #e94b35 55%,
+    var(--color-club-400) 100%
+  );
+  box-shadow: 0 0 5px rgb(255 212 59 / 45%);
+  transition: transform 80ms linear;
+  will-change: transform;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sg-scroll-progress__fill {
+    transition: none;
+  }
+}
