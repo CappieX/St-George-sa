@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+  <defs><linearGradient id="bg" x1="40" y1="0" x2="680" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#252326"/><stop offset="1" stop-color="#111113"/></linearGradient><linearGradient id="cap" x1="220" y1="300" x2="470" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#cf303a"/><stop offset="1" stop-color="#78131d"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h720v900H0z"/><circle cx="570" cy="210" r="220" fill="#b51f2b" fill-opacity=".12"/>
+  <path d="M198 494c7-122 71-204 169-204 98 0 155 79 164 203-104-33-231-33-333 1Z" fill="url(#cap)" stroke="#e1ae55" stroke-width="3"/>
+  <path d="M195 494c107-39 231-39 341-1 35 12 48 32 22 48-49 30-270 28-354 4-36-10-42-34-9-51Z" fill="#151518" stroke="#a78b54" stroke-width="3"/>
+  <path d="M367 349v125m-84-83h168m-140-39 112 92m-112 0 112-92" stroke="#ffd43b" stroke-opacity=".22" stroke-width="2"/>
+  <path d="M350 390h36v36h-36z" fill="#ffd43b"/><path d="m368 397 11 10-11 12-11-12 11-10Z" fill="#b51f2b"/>
+  <text x="360" y="700" fill="#fff5df" fill-opacity=".58" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">CONCEPT DESIGN · NOT OFFICIAL STOCK</text>
+</svg>

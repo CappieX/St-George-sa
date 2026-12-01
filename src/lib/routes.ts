@@ -28,6 +28,11 @@ export const routePaths = {
   contact: "/contact",
   standings: "/standings",
   search: "/search",
+  store: "/store",
+  cart: "/store/cart",
+  checkout: "/store/checkout",
+  tickets: "/tickets",
+  account: "/account",
 } as const;
 
 export type RouteKey = keyof typeof routePaths;

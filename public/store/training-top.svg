@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+  <defs><linearGradient id="bg" x1="30" y1="0" x2="690" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#292326"/><stop offset="1" stop-color="#111113"/></linearGradient><linearGradient id="cloth" x1="230" y1="160" x2="490" y2="670" gradientUnits="userSpaceOnUse"><stop stop-color="#c62c37"/><stop offset="1" stop-color="#74101a"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h720v900H0z"/><circle cx="570" cy="210" r="220" fill="#b51f2b" fill-opacity=".12"/>
+  <path d="m222 166-91 74 61 112 57-28-15 328h252l-15-328 57 28 61-112-91-74-72-25c-11 38-31 58-66 58s-55-20-66-58l-72 25Z" fill="url(#cloth)" stroke="#d7d0c4" stroke-opacity=".5" stroke-width="3"/>
+  <path d="M292 146c8 36 31 56 68 56s60-20 68-56l-39-14c-6 21-15 31-29 31s-23-10-29-31l-39 14Z" fill="#151518"/>
+  <path d="M249 251v382m222-382v382" stroke="#111113" stroke-opacity=".6" stroke-width="10"/>
+  <path d="M177 264 142 246m401 18 35-18" stroke="#ffd43b" stroke-width="8"/>
+  <path d="M348 318h25v25h-25z" fill="#ffd43b"/><path d="m361 323 7 6-7 9-7-9 7-6Z" fill="#b51f2b"/>
+  <text x="360" y="390" fill="#fff5df" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="3" text-anchor="middle">TRAINING</text>
+  <text x="360" y="421" fill="#ffd43b" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="4" text-anchor="middle">SUPPORTER EDITION</text>
+  <text x="360" y="700" fill="#fff5df" fill-opacity=".58" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">CONCEPT DESIGN · NOT OFFICIAL STOCK</text>
+</svg>

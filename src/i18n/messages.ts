@@ -40,6 +40,10 @@ const am = {
     fanNews: "ዜና",
     fanMedia: "ሚዲያ",
     fanClub: "ክለብ",
+    store: "መደብር",
+    tickets: "ቲኬቶች",
+    cart: "ጋሪ",
+    account: "መለያ",
   },
   actions: {
     readMore: "ተጨማሪ ያንብቡ",
@@ -397,6 +401,10 @@ const en: Dictionary = {
     fanNews: "News",
     fanMedia: "Media",
     fanClub: "Club",
+    store: "Store",
+    tickets: "Tickets",
+    cart: "Cart",
+    account: "Account",
   },
   actions: {
     readMore: "Read more",

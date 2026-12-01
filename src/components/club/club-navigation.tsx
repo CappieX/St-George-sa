@@ -11,6 +11,7 @@ import { cn } from "@/lib/cn";
 import { localePath, routePaths } from "@/lib/routes";
 import { panelNav, primaryNav } from "./nav-items";
 import { RotatingSlogan } from "./rotating-slogan";
+import { CartCountLink } from "./storefront";
 
 /** True when `href` is the current route (or an ancestor of it). */
 function isActivePath(pathname: string, href: string, isHome: boolean): boolean {
@@ -157,7 +158,7 @@ export function ClubNavigation({
 
           <nav
             aria-label={dict.nav.menu}
-            className="sg-header-nav hidden items-center gap-0.5 xl:flex"
+            className="sg-header-nav hidden items-center gap-0.5 min-[100rem]:flex"
           >
             {primaryNav.map((item) => {
               const href = localePath(locale, routePaths[item.route]);
@@ -187,6 +188,7 @@ export function ClubNavigation({
           </nav>
 
           <div className="sg-header-controls ml-auto flex items-center gap-2">
+            <CartCountLink locale={locale} />
             <Link
               href={localePath(locale, routePaths.search)}
               aria-label={dict.search.open}
@@ -210,7 +212,7 @@ export function ClubNavigation({
               href={membershipHref}
               className={cn(
                 "sg-header-membership",
-                buttonClass("secondary", "sm", "hidden lg:inline-flex xl:hidden"),
+                buttonClass("secondary", "sm", "hidden lg:inline-flex min-[100rem]:hidden"),
               )}
             >
               {dict.nav.membership}
@@ -223,7 +225,7 @@ export function ClubNavigation({
               aria-expanded={open}
               aria-controls="club-navigation-panel"
               aria-label={open ? dict.nav.closeMenu : dict.nav.openMenu}
-              className="sg-header-menu-toggle inline-flex h-10 w-10 items-center justify-center rounded-pill border border-charcoal-700 text-ivory-100 transition-colors duration-300 ease-sg-out hover:border-club-400 hover:text-club-400 xl:hidden"
+              className="sg-header-menu-toggle inline-flex h-10 w-10 items-center justify-center rounded-pill border border-charcoal-700 text-ivory-100 transition-colors duration-300 ease-sg-out hover:border-club-400 hover:text-club-400 min-[100rem]:hidden"
             >
               {open ? (
                 <X aria-hidden className="h-5 w-5" />
@@ -238,7 +240,7 @@ export function ClubNavigation({
       <div
         id="club-navigation-panel"
         hidden={!open}
-        className="border-b border-charcoal-700/70 bg-charcoal-900 text-ivory-100 xl:hidden"
+        className="border-b border-charcoal-700/70 bg-charcoal-900 text-ivory-100 min-[100rem]:hidden"
       >
         <Container size="wide" className="py-4">
           <ul className="grid gap-1 sm:grid-cols-2">
