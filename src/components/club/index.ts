@@ -21,4 +21,5 @@ export { RelatedLinks } from "./related-links";
 export { ContactForm } from "./contact-form";
 export { SearchExperience } from "./search-experience";
 export { ClubFooter } from "./club-footer";
+export { FooterReveal } from "./FooterReveal";
 export { primaryNav, panelNav, fanNav, type NavItem } from "./nav-items";

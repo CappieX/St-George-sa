@@ -1805,6 +1805,35 @@
   }
 }
 
+/*
+ * Footer reveal
+ *
+ * This is intentionally driven by FooterReveal's requestAnimationFrame loop,
+ * rather than a CSS view timeline. The footer itself is the measured scroll
+ * target, so the animation works in browsers which do not implement
+ * `animation-timeline: view()`. `clip-path` also clips hit testing, leaving
+ * links available as soon as their visible portion has expanded into view.
+ */
+.sg-footer-reveal {
+  position: relative;
+  z-index: 0;
+  isolation: isolate;
+}
+
+.sg-footer-reveal[data-footer-reveal-ready="true"] {
+  clip-path: circle(var(--sg-footer-reveal-radius, 14px) at 50% 0);
+  -webkit-clip-path: circle(var(--sg-footer-reveal-radius, 14px) at 50% 0);
+  will-change: clip-path;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .sg-footer-reveal[data-footer-reveal-ready="true"] {
+    clip-path: none;
+    -webkit-clip-path: none;
+    will-change: auto;
+  }
+}
+
 .sg-scroll-progress {
   position: fixed;
   inset: 0 0 auto;
