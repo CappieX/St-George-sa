@@ -1,6 +1,7 @@
 import {
   ClubFooter,
   ClubNavigation,
+  FooterReveal,
   MobileFanNavigation,
 } from "@/components/club";
 import { PwaManager } from "@/components/pwa/pwa-manager";
@@ -34,7 +35,9 @@ export default async function LocaleLayout({
       <main lang={locale} className="flex flex-1 flex-col">
         {children}
       </main>
-      <ClubFooter locale={locale} />
+      <FooterReveal>
+        <ClubFooter locale={locale} />
+      </FooterReveal>
       <MobileFanNavigation locale={locale} />
       <PwaManager locale={locale} />
       <SanjawWidget locale={locale} />
