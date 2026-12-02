@@ -14,6 +14,8 @@ import {
   Trophy,
   UserCog,
   Users,
+  UserRound,
+  ShoppingBag,
   type LucideIcon,
 } from "lucide-react";
 import type { Dictionary } from "@/i18n/messages";
@@ -40,6 +42,8 @@ export const primaryNav: readonly NavItem[] = [
   { route: "heritage", labelKey: "heritage", icon: Landmark },
   { route: "media", labelKey: "media", icon: Images },
   { route: "membership", labelKey: "membership", icon: Ticket },
+  { route: "store", labelKey: "store", icon: ShoppingBag },
+  { route: "tickets", labelKey: "tickets", icon: Ticket },
   { route: "contact", labelKey: "contact", icon: Radio },
 ];
 
@@ -58,6 +62,7 @@ export const panelNav: readonly NavItem[] = [
   { route: "management", labelKey: "management", icon: Briefcase },
   { route: "coaches", labelKey: "coaches", icon: UserCog },
   { route: "search", labelKey: "search", icon: Search },
+  { route: "account", labelKey: "account", icon: UserRound },
 ];
 
 /** The five-thumb reachability set for the mobile fan navigation. */

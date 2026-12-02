@@ -1269,7 +1269,7 @@
 
   .sg-site-header.is-compact .sg-header-brand {
     left: 1.25rem;
-    width: min(250px, calc(100vw - 10.25rem));
+    width: min(160px, calc(100vw - 12.5rem));
     grid-template-columns: 2rem minmax(0, 1fr);
     gap: 0.5rem;
   }

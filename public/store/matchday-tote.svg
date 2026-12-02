@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+  <defs><linearGradient id="bg" x1="40" y1="0" x2="680" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#252326"/><stop offset="1" stop-color="#111113"/></linearGradient><linearGradient id="bag" x1="230" y1="330" x2="480" y2="690" gradientUnits="userSpaceOnUse"><stop stop-color="#e4d7bd"/><stop offset="1" stop-color="#bca987"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h720v900H0z"/><circle cx="570" cy="210" r="220" fill="#ffd43b" fill-opacity=".08"/>
+  <path d="M263 410v-77c0-63 39-106 97-106s97 43 97 106v77" stroke="#c6ad7d" stroke-width="20"/>
+  <path d="m207 382 307 0 42 310H166l41-310Z" fill="url(#bag)" stroke="#f3e7d0" stroke-width="4"/>
+  <path d="M206 415h310" stroke="#a98f66" stroke-width="5"/>
+  <path d="M339 487h42v42h-42z" fill="#b51f2b"/><path d="m360 495 13 12-13 15-13-15 13-12Z" fill="#ffd43b"/>
+  <text x="360" y="570" fill="#252326" font-family="Arial,sans-serif" font-size="16" font-weight="700" letter-spacing="2" text-anchor="middle">MATCHDAY</text>
+  <text x="360" y="598" fill="#7c141d" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="3" text-anchor="middle">SAINT GEORGE SUPPORTER</text>
+  <text x="360" y="750" fill="#fff5df" fill-opacity=".58" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">CONCEPT DESIGN · NOT OFFICIAL STOCK</text>
+</svg>

@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 900" fill="none">
+  <defs><linearGradient id="bg" x1="40" y1="0" x2="680" y2="900" gradientUnits="userSpaceOnUse"><stop stop-color="#252326"/><stop offset="1" stop-color="#111113"/></linearGradient></defs>
+  <path fill="url(#bg)" d="M0 0h720v900H0z"/><circle cx="560" cy="190" r="230" fill="#ffd43b" fill-opacity=".08"/>
+  <g transform="rotate(-13 360 445)"><rect x="126" y="360" width="468" height="144" rx="8" fill="#a91d29"/><path d="M126 360h468v25H126zm0 119h468v25H126z" fill="#ffd43b"/><path d="M160 384h20v95h-20zm360 0h20v95h-20z" fill="#191719"/><path d="M214 408h292v48H214z" fill="#171719"/><text x="360" y="440" fill="#fff5df" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing="3" text-anchor="middle">SAINT GEORGE</text><path d="m180 504-18 83h12l25-83m338 0 18 83h-12l-25-83" fill="#ffd43b"/></g>
+  <text x="360" y="700" fill="#fff5df" fill-opacity=".58" font-family="Arial,sans-serif" font-size="12" letter-spacing="4" text-anchor="middle">CONCEPT DESIGN · NOT OFFICIAL STOCK</text>
+</svg>
