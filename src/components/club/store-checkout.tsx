@@ -15,6 +15,7 @@ import {
   saveOrder,
   subscribeStore,
 } from "@/lib/store-state";
+import { PERSONALIZATION_FEE_ETB } from "@/data/storeProducts";
 
 export function StoreCheckout({
   products,
@@ -38,7 +39,14 @@ export function StoreCheckout({
       }),
     [cart, products],
   );
-  const subtotal = lines.reduce((sum, { item, product }) => sum + item.quantity * product.priceEtb, 0);
+  const subtotal = lines.reduce(
+    (sum, { item, product }) =>
+      sum +
+      item.quantity *
+        (product.priceEtb +
+          (item.personalization ? PERSONALIZATION_FEE_ETB : 0)),
+    0,
+  );
   const delivery = lines.length > 0 ? 120 : 0;
   const total = subtotal + delivery;
   const currency = new Intl.NumberFormat(locale === "am" ? "am-ET" : "en-ET");
@@ -64,11 +72,14 @@ export function StoreCheckout({
       items: lines.map(({ item, product }) => ({
         productId: product.id,
         name: product.name,
-        image: product.images[0] ?? "/brand/st-george-badge.png",
+        image: product.frontImage,
         quantity: item.quantity,
         size: item.size,
         color: item.color,
-        unitPriceEtb: product.priceEtb,
+        personalization: item.personalization,
+        unitPriceEtb:
+          product.priceEtb +
+          (item.personalization ? PERSONALIZATION_FEE_ETB : 0),
       })),
       subtotalEtb: subtotal,
       deliveryEtb: delivery,
@@ -161,13 +172,24 @@ export function StoreCheckout({
           {lines.map(({ item, product }) => (
             <li key={`${item.productId}-${item.size}-${item.color}`} className="flex gap-3">
               <div className="relative h-20 w-16 shrink-0 overflow-hidden bg-surface-muted">
-                <Image src={product.images[0] ?? "/brand/st-george-badge.png"} alt="" fill sizes="4rem" className="object-cover" />
+                <Image src={product.frontImage} alt="" fill sizes="4rem" className="object-contain bg-[#f2f0ec]" />
               </div>
               <div className="min-w-0 flex-1">
                 <p className="font-semibold text-body-sm text-foreground">{product.name}</p>
-                <p className="text-caption text-muted">{item.quantity} × {item.size ?? "One size"}</p>
+                <p className="text-caption text-muted">
+                  {item.quantity} × {item.size ?? "One size"}
+                  {item.personalization
+                    ? ` · ${item.personalization.name} #${item.personalization.number}`
+                    : ""}
+                </p>
               </div>
-              <span className="text-caption tabular-nums text-foreground">{currency.format(item.quantity * product.priceEtb)} ETB</span>
+              <span className="text-caption tabular-nums text-foreground">
+                {currency.format(
+                  item.quantity *
+                    (product.priceEtb +
+                      (item.personalization ? PERSONALIZATION_FEE_ETB : 0)),
+                )} ETB
+              </span>
             </li>
           ))}
         </ul>

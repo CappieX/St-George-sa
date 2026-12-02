@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="fabric" x1="0" x2="1" y1="0" y2="1">
+      <stop offset="0" stop-color="#df1839"/>
+      <stop offset="1" stop-color="#a90d29"/>
+    </linearGradient>
+    <filter id="shadow" x="-25%" y="-25%" width="150%" height="150%">
+      <feDropShadow dx="0" dy="20" stdDeviation="24" flood-color="#000" flood-opacity=".22"/>
+    </filter>
+  </defs>
+  <rect width="1024" height="1024" rx="40" fill="#f2f0ec"/>
+  <path d="m337 142 122-72h106l122 72 166 98-106 165-88-46v526H265V359l-88 46L71 240z"
+        fill="url(#fabric)" stroke="#d4aa00" stroke-width="14" stroke-linejoin="round" filter="url(#shadow)"/>
+  <path d="m337 142 173 116 177-116-107-72H459z" fill="#ffd100"/>
+  <path d="M398 82q112 170 224 0" fill="none" stroke="#8f0d26" stroke-width="28"/>
+  <path d="M265 359 118 278l-47-38 106 165 88-46zM759 359l147-81 47-38-106 165-88-46z" fill="#ffd100"/>
+  <path d="M282 792h460M282 828h460" stroke="#ffd100" stroke-width="8" opacity=".22"/>
+</svg>

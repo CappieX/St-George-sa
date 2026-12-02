@@ -83,6 +83,9 @@ export function StoreOrderConfirmation({
                   <p className="font-semibold text-foreground">{item.name}</p>
                   <p className="text-caption text-muted">
                     {[item.size, item.color, `Qty ${item.quantity}`].filter(Boolean).join(" · ")}
+                    {item.personalization
+                      ? ` · ${item.personalization.name} #${item.personalization.number}`
+                      : ""}
                   </p>
                 </div>
                 <p className="text-caption tabular-nums text-foreground">

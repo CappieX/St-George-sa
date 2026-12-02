@@ -7,6 +7,7 @@ import {
 import { PwaManager } from "@/components/pwa/pwa-manager";
 import { SanjawWidget } from "@/features/sanjaw/components/sanjaw-widget";
 import { locales, toLocale } from "@/i18n/config";
+import { StoreCartProvider } from "@/components/club/StoreCartProvider";
 
 /** Enumerate the supported locales so every localized route is rendered. */
 export function generateStaticParams() {
@@ -30,17 +31,19 @@ export default async function LocaleLayout({
 
   return (
     <div className="sg-locale contents" lang={locale}>
-      <div id="top" />
-      <ClubNavigation locale={locale} />
-      <main lang={locale} className="flex flex-1 flex-col">
-        {children}
-      </main>
-      <FooterReveal>
-        <ClubFooter locale={locale} />
-      </FooterReveal>
-      <MobileFanNavigation locale={locale} />
-      <PwaManager locale={locale} />
-      <SanjawWidget locale={locale} />
+      <StoreCartProvider locale={locale}>
+        <div id="top" />
+        <ClubNavigation locale={locale} />
+        <main lang={locale} className="flex flex-1 flex-col">
+          {children}
+        </main>
+        <FooterReveal>
+          <ClubFooter locale={locale} />
+        </FooterReveal>
+        <MobileFanNavigation locale={locale} />
+        <PwaManager locale={locale} />
+        <SanjawWidget locale={locale} />
+      </StoreCartProvider>
     </div>
   );
 }

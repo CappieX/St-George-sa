@@ -1,5 +1,10 @@
 # Store checkout and payment integration
 
+The storefront includes a **payment-method preview** in the bag drawer for
+Telebirr, CBE Birr and card alongside the active cash-on-delivery demo. These
+digital choices are presentation-only: selecting one does not authorize or
+collect payment and does not change checkout's cash-on-delivery order status.
+
 ## What works without configuration
 
 The storefront runs without payment credentials or external services. It

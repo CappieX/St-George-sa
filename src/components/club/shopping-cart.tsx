@@ -15,6 +15,7 @@ import {
   subscribeStore,
   writeCart,
 } from "@/lib/store-state";
+import { PERSONALIZATION_FEE_ETB } from "@/data/storeProducts";
 
 export function ShoppingCart({
   products,
@@ -38,7 +39,11 @@ export function ShoppingCart({
     [cart, products],
   );
   const subtotal = lines.reduce(
-    (sum, { item, product }) => sum + item.quantity * product.priceEtb,
+    (sum, { item, product }) =>
+      sum +
+      item.quantity *
+        (product.priceEtb +
+          (item.personalization ? PERSONALIZATION_FEE_ETB : 0)),
     0,
   );
   const delivery = lines.length > 0 ? 120 : 0;
@@ -80,7 +85,7 @@ export function ShoppingCart({
         {lines.map(({ item, product }, index) => (
           <article key={`${item.productId}-${item.size}-${item.color}`} className="grid grid-cols-[6rem_minmax(0,1fr)] gap-4 py-5 sm:grid-cols-[8rem_minmax(0,1fr)_auto] sm:gap-6">
             <Link href={localePath(locale, `${routePaths.store}/${product.slug}`)} className="relative aspect-[4/5] overflow-hidden bg-surface-muted">
-              <Image src={product.images[0] ?? "/brand/st-george-badge.png"} alt={`${product.name} concept`} fill sizes="8rem" className="object-cover" />
+              <Image src={product.frontImage} alt={product.name} fill sizes="8rem" className="object-contain bg-[#f2f0ec]" />
             </Link>
             <div className="flex min-w-0 flex-col gap-2">
               <div className="flex items-start justify-between gap-3">
@@ -89,7 +94,14 @@ export function ShoppingCart({
                     {product.name}
                   </Link>
                   <p className="mt-1 text-caption text-muted">
-                    {[item.size, item.color].filter(Boolean).join(" · ")}
+                    {[
+                      item.size,
+                      item.color,
+                      item.personalization &&
+                        `${item.personalization.name} · #${item.personalization.number}`,
+                    ]
+                      .filter(Boolean)
+                      .join(" · ")}
                   </p>
                 </div>
                 <button type="button" onClick={() => removeItem(index)} aria-label={`Remove ${product.name}`} className="grid h-10 w-10 shrink-0 place-items-center text-muted hover:text-heritage-300 sm:hidden">
@@ -107,7 +119,11 @@ export function ShoppingCart({
                   </button>
                 </div>
                 <span className="font-semibold tabular-nums text-foreground">
-                  {currency.format(product.priceEtb * item.quantity)} ETB
+                  {currency.format(
+                    (product.priceEtb +
+                      (item.personalization ? PERSONALIZATION_FEE_ETB : 0)) *
+                      item.quantity,
+                  )} ETB
                 </span>
               </div>
             </div>

@@ -20,6 +20,7 @@ export { SponsorsShowcase } from "./sponsors-showcase";
 export { RelatedLinks } from "./related-links";
 export { ContactForm } from "./contact-form";
 export { Storefront, CartCountLink } from "./storefront";
+export { StoreCartProvider } from "./StoreCartProvider";
 export { ProductDetail } from "./product-detail";
 export { ShoppingCart } from "./shopping-cart";
 export { StoreCheckout } from "./store-checkout";

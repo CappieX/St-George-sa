@@ -1,26 +1,35 @@
 import { z } from "zod";
 
-export const productSchema = z.object({
+export const storeProductSchema = z.object({
   id: z.string(),
   slug: z.string(),
+  sku: z.string(),
   name: z.string(),
+  amharicName: z.string(),
   description: z.string().nullable(),
   priceEtb: z.number().int().nonnegative(),
   category: z.string(),
-  sizes: z.array(z.string()).default([]),
-  colors: z.array(z.string()).default([]),
-  images: z.array(z.string()).default([]),
-  badge: z.enum(["new", "bestseller", "limited"]).nullable(),
-  inStock: z.boolean(),
-  featured: z.boolean().default(false),
+  badge: z.string(),
+  sizes: z.array(z.string()),
+  frontImage: z.string(),
+  backImage: z.string().nullable(),
+  customizable: z.boolean(),
 });
-export type Product = z.infer<typeof productSchema>;
+export type StoreProduct = z.infer<typeof storeProductSchema>;
+export type Product = StoreProduct;
 
 export const cartItemSchema = z.object({
   productId: z.string(),
   quantity: z.number().int().positive(),
   size: z.string().nullable(),
   color: z.string().nullable(),
+  personalization: z
+    .object({
+      name: z.string().max(12),
+      number: z.string().max(2),
+    })
+    .nullable()
+    .default(null),
 });
 export type CartItem = z.infer<typeof cartItemSchema>;
 
@@ -31,6 +40,13 @@ export const orderItemSchema = z.object({
   quantity: z.number().int().positive(),
   size: z.string().nullable(),
   color: z.string().nullable(),
+  personalization: z
+    .object({
+      name: z.string().max(12),
+      number: z.string().max(2),
+    })
+    .nullable()
+    .default(null),
   unitPriceEtb: z.number().int().nonnegative(),
 });
 
